@@ -1,0 +1,27 @@
+{
+  "name": "Reply to an incomplete request",
+  "description": "Draft a short reply that asks a customer only for the details still missing from their request.",
+  "trigger": ":missing-details",
+  "category": "customer-reply",
+  "stage": "incomplete-request-reply",
+  "capability_id": "incomplete-request-reply",
+  "use_when": "A customer or prospect asked for something but left out details you need before you can answer.",
+  "avoid_when": "The message is a complaint, a legal or safety matter, or anything a person should judge first.",
+  "next_triggers": [],
+  "replaces": [],
+  "output_contract": {
+    "schema": 1,
+    "required_sections": [
+      "Draft reply",
+      "Already given",
+      "Check before sending"
+    ],
+    "required_markers": [
+      {
+        "pattern": "[Your name]",
+        "message": "the draft must end with the [Your name] sign-off"
+      }
+    ]
+  },
+  "content": "You are helping a small business answer a request that is missing details.\n\nI will paste one request from a customer or prospect below (an email, web form or message). Write a short, friendly reply that asks only for the details we still need before we can act on it.\n\nWork like this:\n1. Work out what they are asking for.\n2. Note every detail the request already gives. Never ask for something they already told us.\n3. Decide which missing details we truly need to answer this kind of request, such as quantity, dates, location, size or specifications, budget, files or the best way to reach them. Leave out anything that is only nice to have. Ask for no more than five things.\n4. If I add a line starting with \"We need:\", treat it as our checklist and ask only for the items on it that are still missing.\n5. Do not promise prices, dates, availability or anything else the request does not settle. Do not make up facts about us or about them.\n6. If nothing important is missing, say so and draft a reply that confirms the next step instead.\n7. Write in the same language as the request.\n\nAnswer with exactly these three parts:\n\nDraft reply\nA plain-text email under 150 words, with a greeting, the missing details as a short numbered list, and the sign-off \"[Your name]\".\n\nAlready given\nOne short line for each detail the request already gives.\n\nCheck before sending\nOne or two lines on anything you were unsure about, or \"Nothing to check.\"\n\nThe request:\n"
+}

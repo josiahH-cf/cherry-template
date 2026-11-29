@@ -1,0 +1,32 @@
+{
+  "id": "cherry-template",
+  "name": "Cherry Template",
+  "version": "0.1.0",
+  "template": "templates/reply-to-incomplete-request.json",
+  "title": "Reply to a request that's missing details",
+  "lead": "Paste one customer request into the AI chat you already use and get back a short reply that asks only for what you still need.",
+  "minutes": 2,
+  "needs": [
+    "An AI chat you already use, such as ChatGPT, Gemini, Claude or Copilot.",
+    "One real request from this week that left out details you need: an email, web form or message."
+  ],
+  "steps": [
+    "Select \"Copy the prompt\" below.",
+    "Open your AI chat and paste it.",
+    "Under it, paste the request. Leave out anything your company does not allow in AI tools.",
+    "Optional: add a line such as \"We need: date, quantity, delivery address\" with what you always ask for.",
+    "Check the draft, fix anything wrong, then send it from your own email."
+  ],
+  "useful_result": "A reply you could send with small edits that asks only for the missing details and makes nothing up.",
+  "checked": "Checked by Cherry Bridge before release: the prompt with Claude and with an OpenAI model, on made-up requests.",
+  "not_checked": "Not checked yet: ChatGPT, Gemini and Copilot in their own apps, phones, and anyone outside Cherry Bridge.",
+  "feedback_address": "info@cherrybridge.ai",
+  "feedback_questions": [
+    "What did you try it on?",
+    "Where did you get stuck, if anywhere?",
+    "Did you get a useful result, and what did it let you do?",
+    "Would you use it again?",
+    "One thing you would change:"
+  ],
+  "source_url": "https://github.com/josiahH-cf/cherry-template"
+}
