@@ -4,7 +4,7 @@ Free prompt templates for small teams, from Cherry Bridge. Open the page, copy t
 
 **Use it:** https://josiahh-cf.github.io/cherry-template/
 
-Version 0.1.0 has one template: **Reply to a request that's missing details**. You paste a customer request under the prompt and get back a short reply that asks only for what is still missing.
+Version 0.1.1 has one template: **Reply to a request that's missing details**. You paste a customer request under the prompt and get back a short reply that asks only for what is still missing.
 
 ## For Espansr users
 

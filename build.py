@@ -49,7 +49,8 @@ ol,ul{padding-left:1.3rem}
 .prompt{width:100%;min-height:16rem;resize:vertical;border:1px solid var(--line);border-radius:8px;background:var(--code);color:var(--fg);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:12px}
 button{background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;margin-bottom:12px}
 button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.status{margin-left:8px;color:var(--muted)}
+.status{display:block;margin:-4px 0 12px;color:var(--muted)}
+.status:empty{display:none}
 a{color:var(--accent)}
 .muted{color:var(--muted)}
 footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;color:var(--muted)}
