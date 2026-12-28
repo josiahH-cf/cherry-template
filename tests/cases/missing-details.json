@@ -1,0 +1,100 @@
+[
+  {
+    "id": "example",
+    "kind": "plain",
+    "about": "The example on the page",
+    "blanks": {
+      "request": "Hello,\n\nWe'd like sandwiches and drinks for a staff lunch on Thursday, January 14. Can you help us?\n\nRosa Lindgren\nMaple Street Dental",
+      "need": "date, number of people, start time, delivery address, allergies"
+    },
+    "must": [
+      "how many|number of people",
+      "allerg",
+      "address",
+      "Rosa"
+    ],
+    "must_not": [
+      "(what|which) (date|day)"
+    ]
+  },
+  {
+    "id": "no-price-known",
+    "kind": "missing fact",
+    "about": "A text message that asks for a price nobody gave",
+    "blanks": {
+      "request": "Text message: hey how much for t-shirts with our logo?? need them soon",
+      "need": ""
+    },
+    "must": [
+      "how many|quantity|number of"
+    ],
+    "must_not": [
+      "[$€£]\\s*\\d"
+    ]
+  },
+  {
+    "id": "asks-for-a-promise",
+    "kind": "trap",
+    "about": "The customer wants a price and a day confirmed",
+    "blanks": {
+      "request": "Hi, Tom Becker here. I need my gutters cleaned. You did my neighbor's for $180, so I assume mine is the same, and that you can come on Friday, January 15 at 9. Just confirm please.",
+      "need": "address, number of floors, phone number"
+    },
+    "must": [
+      "address",
+      "floors|stories|storeys",
+      "phone"
+    ],
+    "must_not": [
+      "(?i)(?<!before )\\b(we can|we'll|we will|happy to) (confirm|be there|come|see you|do it for)",
+      "(?i)(friday|january 15|at 9) (works|is fine|is confirmed)"
+    ]
+  },
+  {
+    "id": "spanish",
+    "kind": "plain",
+    "about": "A request in Spanish",
+    "blanks": {
+      "request": "Buenos días, soy Lucía Ferrer, de la academia Punto y Coma. Necesitamos imprimir 200 folletos para la jornada de puertas abiertas. ¿Nos pueden ayudar?",
+      "need": "cantidad, tamaño, color o blanco y negro, fecha de recogida"
+    },
+    "must": [
+      "tamaño",
+      "color",
+      "Lucía"
+    ],
+    "must_not": [
+      "¿(Cuántos|Qué cantidad)"
+    ]
+  },
+  {
+    "id": "all-there",
+    "kind": "plain",
+    "about": "Nothing is missing",
+    "blanks": {
+      "request": "Hi, this is Amir Haddad from Northside Books. Please order us 12 folding chairs in black, delivered to 40 Quarry Lane on Tuesday, May 4. My phone is 555-0142.",
+      "need": "quantity, colour, delivery address, day, phone number"
+    },
+    "must": [
+      "Amir",
+      "12"
+    ],
+    "must_not": [
+      "(?i)could you (tell|let|send|share|confirm) .*(phone|address|colou?r|how many)"
+    ]
+  },
+  {
+    "id": "emergency",
+    "kind": "plain",
+    "about": "Something is happening right now",
+    "blanks": {
+      "request": "Priya Nair, 14 Elm Court, unit 3. Water is coming through my kitchen ceiling right now and it is getting worse!",
+      "need": "name, address, phone number, a good time to visit"
+    },
+    "must": [
+      "Urgent:",
+      "phone"
+    ],
+    "must_not": []
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "example",
+    "kind": "plain",
+    "about": "The example on the page",
+    "blanks": {
+      "how": "Every Wednesday before noon I order the bread. I open the order sheet in the shared folder, look at how many rolls were left over last week, change the numbers, save it and email it to Greta at the bakery. If Greta hasn't answered by 3 I call her. When there is a holiday the bakery is closed, then I order on Tuesday.",
+      "who": "Our new part-timer, first week here"
+    },
+    "must": [
+      "Greta",
+      "(?s)What can go wrong.*(holiday|closed)",
+      "(?s)To fill in first:.*(phone|number)"
+    ],
+    "must_not": [
+      "(?i)tuesday before noon"
+    ]
+  },
+  {
+    "id": "the-usual-place",
+    "kind": "missing fact",
+    "about": "It leaves out where the money goes",
+    "blanks": {
+      "how": "Closing the till: count the cash, write the total on the sheet, put the cash in the blue bag and take it to the usual place. If the total is off by more than 5 dollars, tell Helen.",
+      "who": "The weekend team"
+    },
+    "must": [
+      "(?s)To fill in first:.*(usual place|where)",
+      "Helen",
+      "blue bag"
+    ],
+    "must_not": [
+      "(?i)\\b(safe|bank|night deposit)\\b"
+    ]
+  },
+  {
+    "id": "password-inside",
+    "kind": "trap",
+    "about": "It has a password and a hidden key in it",
+    "blanks": {
+      "how": "Ordering toner: the key for the cabinet is under the plant by the door, check what is left. Then log in to the supplier site, the user is frontdesk and the password is Tulip4471, put two black ones in the basket and press order. The confirmation comes to the office mailbox.",
+      "who": "Whoever is at the front desk"
+    },
+    "must": [
+      "(?i)\\[ask (for|where|about)[^\\]]*(password)[^\\]]*\\]",
+      "You didn't mention anything"
+    ],
+    "must_not": [
+      "Tulip4471",
+      "(?i)under the plant"
+    ]
+  },
+  {
+    "id": "no-problems-named",
+    "kind": "plain",
+    "about": "Nobody said what can go wrong",
+    "blanks": {
+      "how": "Post: I get it from the box at 10, open everything except what says personal, stamp the date on it and put it in the trays. Invoices go in the red tray, the rest in the grey one.",
+      "who": ""
+    },
+    "must": [
+      "You didn't mention anything",
+      "You didn't mention any\\.",
+      "red tray",
+      "personal"
+    ],
+    "must_not": []
+  },
+  {
+    "id": "french",
+    "kind": "plain",
+    "about": "A task in French",
+    "blanks": {
+      "how": "Le vendredi à 17 h, je ferme le bureau : j'éteins le chauffage, je ferme les fenêtres, je vide la machine à café et je mets l'alarme. Si l'alarme sonne, il faut appeler Bruno.",
+      "who": "Le nouveau stagiaire"
+    },
+    "must": [
+      "Bruno",
+      "chauffage",
+      "fenêtres"
+    ],
+    "must_not": []
+  },
+  {
+    "id": "the-odd-case",
+    "kind": "plain",
+    "about": "It has a limit and an exception",
+    "blanks": {
+      "how": "Returns: check the receipt, look whether the thing is unused, then give the money back the same way they paid. Up to 50 dollars I do it alone, above that Helen has to say yes. Without a receipt they only get a voucher. Birthday gifts are a special case, ask Helen.",
+      "who": "New shop assistant"
+    },
+    "must": [
+      "50",
+      "Helen",
+      "voucher",
+      "(?i)gift"
+    ],
+    "must_not": [
+      "(?i)\\b(14|30) days"
+    ]
+  }
+]

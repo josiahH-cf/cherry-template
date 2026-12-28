@@ -2,108 +2,96 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="cherry-template-version" content="0.1.1">
-<meta name="description" content="Paste one customer request into the AI chat you already use and get back a short reply that asks only for what you still need.">
-<title>Reply to a request that&#x27;s missing details | Cherry Template</title>
-<style>:root{--bg:#fbfaf8;--fg:#1d1b1a;--muted:#5d5752;--card:#ffffff;--line:#e4dfda;--accent:#a3162e;--accent-fg:#ffffff;--code:#f4f1ee}
-@media (prefers-color-scheme: dark){:root{--bg:#151312;--fg:#f1ece8;--muted:#b3aba5;--card:#1f1c1a;--line:#3a3531;--accent:#e0566b;--accent-fg:#151312;--code:#262220}}
+<meta name="cherry-template-version" content="0.2.0">
+<meta name="description" content="Pick a task you do every week, fill in the blanks, and get something you can use after a short check.">
+<title>Five office tasks you can finish with the AI you already have | Cherry Template</title>
+<style>:root{color-scheme:light dark;--bg:#fbfaf8;--fg:#1d1b1a;--muted:#5d5752;--card:#ffffff;--line:#e4dfda;--edge:#8a827b;--accent:#a3162e;--accent-fg:#ffffff;--code:#f4f1ee}
+@media (prefers-color-scheme: dark){:root{--bg:#151312;--fg:#f1ece8;--muted:#b3aba5;--card:#1f1c1a;--line:#3a3531;--edge:#8d857e;--accent:#ee7f90;--accent-fg:#151312;--code:#262220}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
 main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
 .label{color:var(--accent);font-weight:600;letter-spacing:.02em;margin:0 0 4px}
 h1{font-size:1.9rem;line-height:1.2;margin:0 0 12px}
-h2{font-size:1.15rem;margin:28px 0 8px}
+h2{font-size:1.25rem;margin:36px 0 8px}
+h3{font-size:1rem;margin:16px 0 4px}
 p,li{max-width:65ch}
 .facts{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 0;list-style:none}
 .facts li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.92rem;color:var(--muted)}
 ol,ul{padding-left:1.3rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:12px}
-.prompt{width:100%;min-height:16rem;resize:vertical;border:1px solid var(--line);border-radius:8px;background:var(--code);color:var(--fg);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:12px}
-button{background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;margin-bottom:12px}
+.tasks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.tasks li{max-width:none}
+.tasks a{display:block;background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--fg)}
+.tasks a:hover{border-color:var(--accent)}
+.tasks b{display:block;color:var(--accent);line-height:1.35}
+.result{font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 16px 12px;margin-top:8px}
+.card dl{margin:0}
+.card dt{color:var(--muted);font-size:.92rem;margin-top:8px}
+.card dd{margin:0;white-space:pre-line}
+.card p,.card ol,.card ul{margin:0 0 8px}
+table{border-collapse:collapse;width:100%;margin:4px 0 8px;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.blank{margin-top:16px}
+.blank label{display:block;font-weight:600}
+.hint{margin:0 0 6px;color:var(--muted);font-size:.95rem}
+.missing{margin:0 0 6px;color:var(--accent);font-weight:600}
+textarea{display:block;width:100%;resize:vertical;border:1px solid var(--edge);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;padding:10px 12px}
+textarea[aria-invalid=true]{border:2px solid var(--accent)}
+.prompt{min-height:16rem;background:var(--code);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ais{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
+button{background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;min-height:48px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
 button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.status{display:block;margin:-4px 0 12px;color:var(--muted)}
+.status{margin:0 0 12px;font-weight:600}
 .status:empty{display:none}
 a{color:var(--accent)}
 .muted{color:var(--muted)}
-footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;color:var(--muted)}</style>
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:4px;font-size:.95rem;color:var(--muted)}
+footer h2{font-size:1rem;margin:20px 0 4px;color:var(--fg)}
+footer p{margin:0 0 8px}</style>
 </head>
 <body>
 <main>
 <p class="label">Cherry Template · free</p>
-<h1>Reply to a request that&#x27;s missing details</h1>
-<p>Paste one customer request into the AI chat you already use and get back a short reply that asks only for what you still need.</p>
+<h1>Five office tasks you can finish with the AI you already have</h1>
+<p>Pick a task you do every week, fill in the blanks, and get something you can use after a short check.</p>
 <ul class="facts">
-<li>About 2 minutes</li>
 <li>Nothing to install</li>
 <li>No sign-in on this page</li>
+<li>No tracking</li>
 </ul>
 
-<h2>What you need</h2>
-<ul><li>An AI chat you already use, such as ChatGPT, Gemini, Claude or Copilot.</li><li>One real request from this week that left out details you need: an email, web form or message.</li></ul>
+<h2>Pick a task</h2>
+<ul class="tasks">
+<li><a href="missing-details.html"><b>Reply to a request that&#x27;s missing details</b><span class="result">A reply that asks for what&#x27;s missing</span></a></li>
+<li><a href="what-changed.html"><b>Turn a customer&#x27;s change email into a list of what changed</b><span class="result">Every change, old next to new</span></a></li>
+<li><a href="follow-up.html"><b>Write a friendly follow-up to someone who hasn&#x27;t answered</b><span class="result">One short message and a softer version</span></a></li>
+<li><a href="meeting-notes.html"><b>Turn meeting notes into who does what by when</b><span class="result">A table of jobs, then open questions</span></a></li>
+<li><a href="how-we-do-it.html"><b>Write down how we do a task, so someone else can do it</b><span class="result">Steps, what can go wrong, when to ask</span></a></li>
+</ul>
 
-<h2>Steps</h2>
-<ol><li>Select &quot;Copy the prompt&quot; below.</li><li>Open your AI chat and paste it.</li><li>Under it, paste the request. Leave out anything your company does not allow in AI tools.</li><li>Optional: add a line such as &quot;We need: date, quantity, delivery address&quot; with what you always ask for.</li><li>Check the draft, fix anything wrong, then send it the way you normally reply.</li></ol>
-
-<div class="card">
-<button id="copy" type="button">Copy the prompt</button><span id="copy-status" class="status" role="status" aria-live="polite"></span>
-<label for="prompt" class="muted" style="display:block;margin-bottom:6px">The prompt</label>
-<textarea id="prompt" class="prompt" readonly spellcheck="false">You are helping a small business answer a request that is missing details.
-
-I will paste one request from a customer or prospect below (an email, web form or message). Write a short, friendly reply that asks only for the details we still need before we can act on it.
-
-Work like this:
-1. Work out what they are asking for.
-2. Note every detail the request already gives. Never ask for something they already told us.
-3. Decide which missing details we truly need to answer this kind of request, such as quantity, dates, location, size or specifications, budget, files or the best way to reach them. Leave out anything that is only nice to have. Ask for no more than five things.
-4. If I add a line starting with &quot;We need:&quot;, treat it as our checklist and ask only for the items on it that are still missing.
-5. Do not promise prices, dates, timing, availability or what will happen next. Do not make up facts about us or about them, and do not add advice or instructions of your own.
-6. If nothing important is missing, say so and draft a reply that confirms the next step instead.
-7. Write in the same language as the request.
-8. If the request describes an emergency or a safety risk happening now, such as water coming through a ceiling or flooding a room, no heat in freezing weather, a gas or burning smell, sparks or a break-in, start Check before sending with &quot;Urgent:&quot; and say why, so a person can call them now. An ordinary leak or repair is not an emergency. Do not shorten the reply or the list because of this.
-
-Answer with exactly these three parts:
-
-Draft reply
-A plain-text reply under 150 words, with a greeting, the missing details as a short numbered list, and the sign-off &quot;[Your name]&quot;. If the request came as a text message, keep the reply under 60 words.
-
-Already given
-One short line for each detail the request already gives.
-
-Check before sending
-One or two lines on anything you were unsure about, or &quot;Nothing to check.&quot;
-
-The request:
-</textarea>
-</div>
-
-<h2>A useful result looks like</h2>
-<p>A reply you could send with small edits that asks only for the missing details and makes nothing up.</p>
-
-<h2>Your data</h2>
-<p>This page has no forms, tracking or cookies, and it stores nothing. What you paste goes only to your own AI chat, under that tool's terms. Cherry Bridge never sees it.</p>
-
-<h2>How well it has been checked</h2>
-<p>Checked by Cherry Bridge before release, on made-up requests only: the prompt in Gemini, ChatGPT, Claude and an OpenAI model, and this page in Chrome at phone, tablet and laptop sizes.</p>
-<p>Not checked yet: Copilot, Safari, real phones, Mac, and anyone outside Cherry Bridge.</p>
+<h2>How it works</h2>
+<ol class="steps"><li>Pick a task above. Each one starts with a finished example.</li><li>Fill in the blanks. Leave out anything your company does not allow in AI tools.</li><li>Press the button for your AI. It copies the finished prompt and opens the AI.</li><li>Paste it into the chat and send it.</li><li>Check the answer against the three points on the task page. Then use it.</li></ol>
 
 <h2>Tell us how it went</h2>
-<p><a href="mailto:info@cherrybridge.ai?subject=Cherry%20Template%200.1.1%20feedback&amp;body=Cherry%20Template%200.1.1%0A%0AWhat%20did%20you%20try%20it%20on%3F%0A%0A%0AWhere%20did%20you%20get%20stuck%2C%20if%20anywhere%3F%0A%0A%0ADid%20you%20get%20a%20useful%20result%2C%20and%20what%20did%20it%20let%20you%20do%3F%0A%0A%0AWould%20you%20use%20it%20again%3F%0A%0A%0AOne%20thing%20you%20would%20change%3A%0A">Email your feedback</a> to info@cherrybridge.ai. It goes to Cherry Bridge only; please leave out your customer's details. Stuck? Email the same address. We answer when we can, but no response time is promised.</p>
+<p><a href="mailto:info@cherrybridge.ai?subject=Cherry%20Template%200.2.0%20feedback&amp;body=Cherry%20Template%200.2.0%0A%0AWhich%20tasks%20did%20you%20use%3F%0A%0A%0AHow%20many%20times%20in%20the%20last%20two%20weeks%3F%0A%0A%0AWhere%20did%20you%20get%20stuck%2C%20if%20anywhere%3F%0A%0A%0AWhat%20did%20you%20do%20with%20the%20results%3F%0A%0A%0AOne%20thing%20you%20would%20change%3A%0A">Email your feedback</a> to info@cherrybridge.ai. It goes to Cherry Bridge only; please leave out your customers' details. Stuck? Email the same address. We answer when we can, but no response time is promised.</p>
+<p>The email asks five things:</p>
+<ul class="questions"><li>Which tasks did you use?</li><li>How many times in the last two weeks?</li><li>Where did you get stuck, if anywhere?</li><li>What did you do with the results?</li><li>One thing you would change:</li></ul>
 
 <footer>
-<p>Cherry Template 0.1.1 from Cherry Bridge. This link always shows the newest version; earlier versions stay in the <a href="https://github.com/josiahH-cf/cherry-template">source history</a>. The prompt is free to copy and reuse under the MIT License.</p>
+
+<h2>Your data</h2>
+<p>Nothing you type leaves this page until you copy it and paste it into your own AI chat, under that tool&#x27;s terms. The page has no tracking and no cookies, sends nothing and stores nothing. Cherry Bridge never sees what you type.</p>
+
+<h2>How well it has been checked</h2>
+<p>Checked by Cherry Bridge before release, on made-up cases only: each prompt on six cases with a Claude model and an OpenAI model, and these pages in Chrome on a computer, at phone and desktop size, by touch and by keyboard. The first prompt was also checked in Gemini and ChatGPT for version 0.1.1.</p>
+<p>Not checked yet: the four new prompts pasted into the ChatGPT, Claude, Copilot and Gemini chats themselves, any prompt in Copilot, Safari, real phones, Mac, and anyone outside Cherry Bridge.</p>
+
+<p>Cherry Template 0.2.0 from Cherry Bridge. This link always shows the newest version; earlier versions stay in the <a href="https://github.com/josiahH-cf/cherry-template">source history</a>. The prompts are free to copy and reuse under the MIT License.</p>
 </footer>
 </main>
-<script>(function(){
-  var button=document.getElementById('copy');
-  var box=document.getElementById('prompt');
-  var status=document.getElementById('copy-status');
-  button.addEventListener('click',function(){
-    function done(ok){status.textContent=ok?'Copied. Now paste it into your AI chat.':'Select the text below and copy it.';}
-    if(navigator.clipboard&&window.isSecureContext){
-      navigator.clipboard.writeText(box.value).then(function(){done(true);},function(){box.select();done(document.execCommand&&document.execCommand('copy'));});
-    }else{box.select();done(document.execCommand&&document.execCommand('copy'));}
-  });
-})();</script>
+
 </body>
 </html>

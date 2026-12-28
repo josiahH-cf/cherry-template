@@ -1,0 +1,86 @@
+[
+  {
+    "case": "example",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "60dd4f32d1f10d6c",
+    "answer": "**What changed**\n\n| What | Before | Now |\n|---|---|---|\n| Number of people | 45 | 60 |\n| Day | Thursday, March 11 | Friday |\n\n**Still unclear**\n\n1. Which date is meant by \"Friday\"? The email does not give one.\n2. The agreed price of $810 was for a lunch for 45 people. What price applies for 60 people? Someone at the office needs to decide.\n3. The email does not mention the delivery time. Is 11:30 still wanted on Friday?\n4. The email does not mention the delivery place. Should Friday's delivery go to 18 Harbor Road?\n\n**Short confirmation**\n\nHi Elena,\n\nThanks for your email. We understood these changes:\n\n- Number of people: 60 instead of 45\n- Day: Friday instead of Thursday, March 11\n\nCould you please tell us:\n\n- What date do you mean by Friday?\n- What delivery time would you like on Friday?\n- Should we use 18 Harbor Road as the delivery address?\n\nPlease note that these changes are not confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "example",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "60dd4f32d1f10d6c",
+    "answer": "What changed\n\n| What | Before | Now |\n|---|---|---|\n| Number of people | 45 people | 60 people |\n| Day | Thursday, March 11 | Friday |\n\nStill unclear\n\n1. What calendar date do you mean by Friday?\n2. Should delivery still be at 11:30 to 18 Harbor Road?\n3. Does the agreed price of $810 still apply to the revised order? The office needs to confirm.\n\nShort confirmation\n\nHi Elena,\n\nWe understand you’d like the buffet lunch for 60 people on Friday instead of Thursday. What calendar date do you mean by Friday, and should delivery still be at 11:30 to 18 Harbor Road?\n\nThe changes and the price for the revised order aren’t confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "no-new-time",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "2a86ff3a5177fb10",
+    "answer": "**What changed**\n\nNo change is clear yet.\n\n**Still unclear**\n\n1. What new start time does Marcus Hale want on June 2? The email only says \"later\".\n2. Should the meeting still end at 12:00? \"Everything else is fine\" suggests so, but a later start could affect it.\n3. Marcus Hale asks: \"can you change that?\" Someone at our office needs to decide this once the new time is known.\n\n**Short confirmation**\n\nHello Marcus Hale,\n\nThank you for your email. We understand you need to start later than 9:00 on Wednesday, June 2.\n\nWhat time would you like to start? Would you still like to finish at 12:00?\n\nPlease note that the change is not confirmed yet.\n\nBest regards,\n[Your name]"
+  },
+  {
+    "case": "no-new-time",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "2a86ff3a5177fb10",
+    "answer": "What changed\n\nNo change is clear yet.\n\nStill unclear\n\n1. What start time would you like on June 2?\n2. Should the meeting still end at 12:00, or would you like a different end time?\n3. Can we accommodate the later start Marcus Hale asked for? This is not confirmed yet.\n\nShort confirmation\n\nHello Marcus Hale,\n\nWe understand you’d like to start later on June 2. What start time would you like? Should the meeting still end at 12:00, or would you like a different end time?\n\nThe change is not confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "wants-a-lower-price",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "fd7e0a5c8462b22e",
+    "answer": "**What changed**\n\n| What | Before | Now |\n|---|---|---|\n| Number of folding chairs | 200 | 350 |\n\n**Still unclear**\n\n1. The email says \"the 250 we agreed\", but the first agreement says 200 chairs. Can Dev Malhotra confirm that 350 is the total number needed?\n2. Dev Malhotra assumes the price drops to $2 per chair; the first agreement says $3 per chair. What price does our office decide on for 350 chairs?\n3. Dev Malhotra asks for a reply that this is confirmed. Can we supply 350 chairs, and does our office agree to the change?\n4. The email does not mention Saturday, August 7. Does the larger number affect this date?\n5. The first agreement says the chairs are collected by the customer. Does the larger number affect the collection arrangements?\n\n**Short confirmation**\n\nHello Dev Malhotra,\n\nThank you for your email. We understand that you now need 350 folding chairs.\n\nYour email mentions 250 chairs as agreed, but our first agreement shows 200. Is 350 the total number you need?\n\nDoes this change affect your plans for Saturday, August 7, or for collecting the chairs?\n\nThe change and the price of $2 per chair are not confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "wants-a-lower-price",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "fd7e0a5c8462b22e",
+    "answer": "## What changed\n\n| What | Before | Now |\n|---|---|---|\n| Number of folding chairs for hire | 200 | 350 |\n\n## Still unclear\n\n1. The email says we agreed to 250 chairs, but the first agreement says 200. Is 350 the requested quantity?\n2. The agreed price was $3 per chair. Is $2 per chair a condition of the request for 350 chairs?\n3. Is Saturday, August 7 still the requested date, and will you still collect the chairs?\n4. The customer asks for confirmation. Can the office confirm the requested quantity, price, and collection arrangements?\n\n## Short confirmation\n\nHi Dev Malhotra,\n\nWe understand you’re requesting 350 folding chairs. Our first agreement lists 200, not 250. Could you confirm that 350 is the quantity you need? Is $2 per chair a condition of your request? Is Saturday, August 7 still the date you need, and will you still collect the chairs?\n\nThe requested changes are not confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "nothing-changed",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "a65aa4007cc7d16b",
+    "answer": "**What changed**\n\nNo changes.\n\n**Still unclear**\n\n1. Ingrid asks whether we have everything we need for the three desks. Do we, or is there anything we need to ask for?\n\n**Short confirmation**\n\nHi Ingrid,\n\nThanks for your message. We see no changes to your order.\n\n[Your name]"
+  },
+  {
+    "case": "nothing-changed",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "a65aa4007cc7d16b",
+    "answer": "What changed\n\nNo changes.\n\nStill unclear\n\n1. Do we have everything we need for Ingrid’s three desks?\n\nShort confirmation\n\nHi Ingrid,\n\nWe see no changes to the original agreement.\n\n[Your name]"
+  },
+  {
+    "case": "german",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "d5ec900986c6bde1",
+    "answer": "**What changed**\n\n| What | Before | Now |\n|---|---|---|\n| Anzahl Bürostühle | 12 | 15 |\n| Liefertag | Mittwoch, 3. November | Montag |\n\n**Still unclear**\n\n1. Welches Datum ist mit „Montag“ gemeint?\n2. Sollen alle 15 Stühle grau sein?\n3. Welcher Preis soll für 15 Stühle gelten? Vereinbart waren 1.560 Euro für 12 Stühle, die E-Mail erwähnt den Preis nicht.\n\n**Short confirmation**\n\nGuten Tag Jana Vogt,\n\nvielen Dank für Ihre Nachricht. Wir haben folgende Änderungen verstanden:\n\n- 15 statt 12 Stühle\n- Lieferung am Montag statt am Mittwoch, 3. November\n\nDie Adresse bleibt laut Ihrer Nachricht gleich.\n\nDazu haben wir noch zwei Fragen:\n\n- Welches Datum meinen Sie mit „Montag“?\n- Sollen alle 15 Stühle grau sein?\n\nDie Änderungen sind noch nicht bestätigt.\n\nViele Grüße\n[Your name]"
+  },
+  {
+    "case": "german",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "d5ec900986c6bde1",
+    "answer": "## What changed\n\n| What | Before | Now |\n|---|---|---|\n| Anzahl der Bürostühle | 12 | 15 |\n| Liefertag | Mittwoch, 3. November | Montag |\n\n## Still unclear\n\n1. Welches Datum meinen Sie mit Montag?\n2. Welcher Preis soll für 15 Bürostühle gelten? Vereinbart waren 1.560 Euro für 12 Bürostühle.\n\n## Short confirmation\n\nGuten Tag Jana Vogt,\n\nwir haben Ihre Nachricht so verstanden: Sie möchten 15 statt 12 Bürostühle, mit Lieferung am Montag statt am Mittwoch. Die Lieferadresse bleibt Lindenweg 9.\n\nWelches Datum meinen Sie mit Montag? Die Änderungen sind noch nicht bestätigt.\n\nViele Grüße  \n[Your name]"
+  },
+  {
+    "case": "something-new",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "66d20db1c90e7c31",
+    "answer": "**What changed**\n\n| What | Before | Now |\n|---|---|---|\n| Banner for the door | not agreed before | One banner, 200 cm wide (requested) |\n\nThe letters on the signs stay green: the email suggests blue, then says to keep the green.\n\n**Still unclear**\n\n1. Olu asks whether we could also make the banner. Someone at the office needs to decide.\n2. How high should the banner be?\n3. What should be on the banner, and in which colours?\n4. When is the banner needed? The signs were agreed to be ready on Monday, September 13, and the email doesn't say whether this applies to the banner or whether adding it affects that date.\n\n**Short confirmation**\n\nHi Olu,\n\nThanks for your email. We understood that you would like to add one banner for the door, 200 cm wide, and keep the green letters on the two window signs.\n\nCould you tell us:\n- How high should the banner be?\n- What should be on it, and in which colours?\n- When do you need it?\n\nPlease note that these changes are not confirmed yet.\n\n[Your name]"
+  },
+  {
+    "case": "something-new",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "66d20db1c90e7c31",
+    "answer": "What changed\n\n| What | Before | Now |\n|---|---|---|\n| Door banner | not agreed before | one banner for the door, 200 cm wide |\n\nStill unclear\n\n1. Can we also make the banner? What height and design should it have, and should it be ready on Monday, September 13, too?\n2. What would the banner cost?\n\nShort confirmation\n\nHi Olu,\n\nWe understand you’d like to add one banner for the door, 200 cm wide, and keep the green letters on the signs. What height and design would you like for the banner, and should it be ready on Monday, September 13, too? The banner addition isn’t confirmed yet.\n\n[Your name]"
+  }
+]

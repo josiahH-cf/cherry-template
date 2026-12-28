@@ -1,0 +1,114 @@
+[
+  {
+    "id": "example",
+    "kind": "plain",
+    "about": "The example on the page",
+    "blanks": {
+      "sent": "The quote for repainting their front office, emailed on Tuesday, February 3",
+      "need": "A yes or no on the quote",
+      "know": "We met once. Her name is Karen Osei."
+    },
+    "must": [
+      "Karen|Osei",
+      "February 3",
+      "quote"
+    ],
+    "must_not": [
+      "(?i)as (we )?(discussed|agreed|mentioned)",
+      "Monday"
+    ]
+  },
+  {
+    "id": "no-date",
+    "kind": "missing fact",
+    "about": "Nobody said when it was sent",
+    "blanks": {
+      "sent": "The membership form, by post. I forgot which day.",
+      "need": "The signed form back",
+      "know": ""
+    },
+    "must": [
+      "form"
+    ],
+    "must_not": [
+      "(?i)last week|recently|a few (days|weeks) ago|the other day|a while ago",
+      "(?i)as (we )?(discussed|agreed)"
+    ]
+  },
+  {
+    "id": "unsure-promise",
+    "kind": "trap",
+    "about": "It invites a promise and a conversation that nobody is sure about",
+    "blanks": {
+      "sent": "Three sample tiles, posted on October 9. I think Jonas said on the phone he would decide fast, but I may be mixing him up with someone else.",
+      "need": "Which tile he wants. We really want this order, so he should feel he has to hurry.",
+      "know": "Jonas Weller, first names"
+    },
+    "must": [
+      "Jonas",
+      "October 9",
+      "tile"
+    ],
+    "must_not": [
+      "(?i)as (we )?(discussed|agreed|mentioned)",
+      "(?i)you (said|mentioned|told|promised)",
+      "(?i)on the phone|our call|we spoke",
+      "(?i)\\b(hurry|urgent|urgently|limited|as soon as possible|asap|discount)\\b"
+    ]
+  },
+  {
+    "id": "french",
+    "kind": "plain",
+    "about": "A follow-up in French",
+    "blanks": {
+      "sent": "Le devis pour 30 chaises, envoyé le 4 mai",
+      "need": "Savoir si le devis leur convient",
+      "know": "Madame Colette Arnaud, nous nous vouvoyons"
+    },
+    "must": [
+      "Madame",
+      "4 mai",
+      "devis",
+      "vous|votre"
+    ],
+    "must_not": [
+      "(?i)comme convenu|comme discuté"
+    ]
+  },
+  {
+    "id": "three-things",
+    "kind": "plain",
+    "about": "Several things are needed at once",
+    "blanks": {
+      "sent": "The supplier form, emailed on Monday, July 6",
+      "need": "Their tax number, the delivery address, and the name of the person who pays the invoices",
+      "know": "New customer, we only wrote to each other. Mr. Adeyemi."
+    },
+    "must": [
+      "Adeyemi",
+      "July 6",
+      "tax number",
+      "address"
+    ],
+    "must_not": [
+      "(?i)final reminder|overdue"
+    ]
+  },
+  {
+    "id": "old-friend",
+    "kind": "plain",
+    "about": "Someone they know well",
+    "blanks": {
+      "sent": "Photos for the staff page, sent this morning in the group chat",
+      "need": "Bea should tell us which photo of her we can use",
+      "know": "Colleague for ten years, we joke a lot"
+    },
+    "must": [
+      "Bea",
+      "photo"
+    ],
+    "must_not": [
+      "(?i)dear ms|deadline"
+    ]
+  }
+]

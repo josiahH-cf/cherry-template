@@ -1,0 +1,52 @@
+{
+  "name": "Who does what by when",
+  "description": "Turn meeting notes into a list of who does what by when, and list what is still open.",
+  "trigger": ":who-does-what",
+  "category": "office-task",
+  "stage": "meeting-notes-to-jobs",
+  "capability_id": "meeting-notes-to-jobs",
+  "use_when": "You have notes from a meeting and people need to know their jobs.",
+  "avoid_when": "The notes are about someone's performance, health or pay, or your company keeps them out of AI tools.",
+  "next_triggers": [],
+  "replaces": [],
+  "output_contract": {
+    "schema": 1,
+    "required_sections": [
+      "Who does what by when",
+      "Open questions"
+    ]
+  },
+  "content": "You are helping someone in a small office turn meeting notes into a list of who does what by when.\n\nWork like this:\n1. Use only what the notes say. Do not add jobs, names, dates or decisions.\n2. Something is a job only if the notes say that someone will do it or that it has to be done. An idea, a wish or something people only talked about is not a job. Put it under Open questions.\n3. Who: use the name in the notes. If the notes name nobody, write \"no name given\". Do not guess who it might be.\n4. By when: copy the day or date exactly as the notes write it. If the notes give no day or date for that job, write \"no date given\". Do not work out a calendar date, and do not borrow a date that belongs to another job or to an event.\n5. If the notes change their mind, use only the last version.\n6. Use the list of who was there only to get names right. If a name could mean two people, or is not on that list, keep the name as the notes write it and ask about it under Open questions. If that list is empty, do not mention it.\n7. Write in the language of the notes, but keep the part names below and the words \"no name given\" and \"no date given\" in English.\n\nAnswer with exactly these two parts:\n\nWho does what by when\nA table with three columns: Who, What, By when. One row for each job.\n\nOpen questions\nA short numbered list: each job without a name or a date, each thing that was talked about but not decided, and anything that is unclear. If there is nothing, write \"No open questions.\"\n\nThe notes:\n\n\nWho was there:\n",
+  "page": {
+    "address": "meeting-notes",
+    "title": "Turn meeting notes into who does what by when",
+    "result": "A table of jobs, then open questions",
+    "blanks": [
+      {
+        "id": "notes",
+        "label": "The notes",
+        "hint": "Paste them as they are. Messy is fine.",
+        "after": "The notes:"
+      },
+      {
+        "id": "there",
+        "label": "Who was there",
+        "hint": "Names, so the spelling comes out right.",
+        "optional": true,
+        "after": "Who was there:"
+      }
+    ],
+    "example": {
+      "blanks": {
+        "notes": "Open day\n- Maya books the tent by Friday\n- Luis sends the invitations by April 3\n- signs are broken, Ben orders new ones\n- music? not sure we need it",
+        "there": "Maya Torres, Luis Grant, Ben Adler"
+      },
+      "answer": "Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Maya Torres | Book the tent | Friday |\n| Luis Grant | Send the invitations | April 3 |\n| Ben Adler | Order new signs | no date given |\n\nOpen questions\n\n1. When does Ben Adler need to order the new signs?\n2. Is music needed for the open day?"
+    },
+    "checks": [
+      "Every name is the right person.",
+      "It says \"no date given\" where nobody gave a date.",
+      "It lists no decision that nobody made."
+    ]
+  }
+}

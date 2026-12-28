@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-SjBLEMwd0nPzM5F/BUpS4NdzWIaGQi/Q3vH1pG2MaQU='; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="cherry-template-version" content="0.2.0">
+<meta name="description" content="Steps, what can go wrong, when to ask">
+<title>Write down how we do a task, so someone else can do it | Cherry Template</title>
+<style>:root{color-scheme:light dark;--bg:#fbfaf8;--fg:#1d1b1a;--muted:#5d5752;--card:#ffffff;--line:#e4dfda;--edge:#8a827b;--accent:#a3162e;--accent-fg:#ffffff;--code:#f4f1ee}
+@media (prefers-color-scheme: dark){:root{--bg:#151312;--fg:#f1ece8;--muted:#b3aba5;--card:#1f1c1a;--line:#3a3531;--edge:#8d857e;--accent:#ee7f90;--accent-fg:#151312;--code:#262220}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
+.label{color:var(--accent);font-weight:600;letter-spacing:.02em;margin:0 0 4px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 12px}
+h2{font-size:1.25rem;margin:36px 0 8px}
+h3{font-size:1rem;margin:16px 0 4px}
+p,li{max-width:65ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:16px 0 0;list-style:none}
+.facts li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.92rem;color:var(--muted)}
+ol,ul{padding-left:1.3rem}
+.tasks{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
+.tasks li{max-width:none}
+.tasks a{display:block;background:var(--card);border:1px solid var(--edge);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--fg)}
+.tasks a:hover{border-color:var(--accent)}
+.tasks b{display:block;color:var(--accent);line-height:1.35}
+.result{font-size:.95rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 16px 12px;margin-top:8px}
+.card dl{margin:0}
+.card dt{color:var(--muted);font-size:.92rem;margin-top:8px}
+.card dd{margin:0;white-space:pre-line}
+.card p,.card ol,.card ul{margin:0 0 8px}
+table{border-collapse:collapse;width:100%;margin:4px 0 8px;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.blank{margin-top:16px}
+.blank label{display:block;font-weight:600}
+.hint{margin:0 0 6px;color:var(--muted);font-size:.95rem}
+.missing{margin:0 0 6px;color:var(--accent);font-weight:600}
+textarea{display:block;width:100%;resize:vertical;border:1px solid var(--edge);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;padding:10px 12px}
+textarea[aria-invalid=true]{border:2px solid var(--accent)}
+.prompt{min-height:16rem;background:var(--code);font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.ais{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
+button{background:var(--accent);color:var(--accent-fg);border:0;border-radius:8px;min-height:48px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.status{margin:0 0 12px;font-weight:600}
+.status:empty{display:none}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:4px;font-size:.95rem;color:var(--muted)}
+footer h2{font-size:1rem;margin:20px 0 4px;color:var(--fg)}
+footer p{margin:0 0 8px}</style>
+</head>
+<body>
+<main>
+<p class="label"><a href="./index.html">Cherry Template: all five tasks</a></p>
+<h1>Write down how we do a task, so someone else can do it</h1>
+<p>You get: steps, what can go wrong, when to ask. <a href="#fill">Skip the example</a></p>
+
+<h2>A finished example</h2>
+<p class="muted">The people and companies are made up.</p>
+<h3>What was typed</h3>
+<div class="card" id="example">
+<dl><dt>How you do it, in your own words</dt><dd>Every Wednesday before noon I order the bread. I open the order sheet in the shared folder, look at how many rolls were left over last week, change the numbers, save it and email it to Greta at the bakery. If Greta hasn&#x27;t answered by 3 I call her. When there is a holiday the bakery is closed, then I order on Tuesday.</dd><dt>Who will do it next</dt><dd>Our new part-timer, first week here</dd></dl>
+</div>
+<h3>What the AI answered</h3>
+<div class="card" id="example-answer">
+<h3>Steps</h3><ol><li>Open the bread order sheet in the shared folder. Order on Wednesday before noon, or on Tuesday if the bakery is closed for a holiday.</li><li>Check how many rolls were left over last week.</li><li>Change the quantities on the order sheet.</li><li>Save the order sheet.</li><li>Email the order sheet to Greta at the bakery.</li></ol><h3>What can go wrong</h3><p>The bakery is closed for a holiday: order on Tuesday instead.<br>Greta hasn’t answered by 3: call her.</p><h3>When to ask</h3><p>If Greta hasn’t answered by 3, call her.</p><p>To fill in first:</p><ul><li>Where in the shared folder is the bread order sheet?</li><li>Where do I find how many rolls were left over last week?</li><li>How do I use the leftover count to decide how many rolls to order?</li><li>What are Greta’s email address and phone number?</li><li>On holiday weeks, what time on Tuesday should I order, and does the 3 o’clock callback apply that day too?</li></ul>
+</div>
+
+<h2 id="fill">1. Fill in the blanks</h2>
+<p>What you type stays on this page until you copy it. Leave out anything your company does not allow in AI tools.</p>
+<div class="blank">
+<label for="blank-how">How you do it, in your own words</label>
+<p class="hint" id="blank-how-hint">Write it the way you would tell a colleague. Leave passwords out.</p>
+<p class="missing" id="blank-how-missing" hidden>Fill this in first.</p>
+<textarea id="blank-how" rows="4" aria-describedby="blank-how-hint blank-how-missing" required autocomplete="off" spellcheck="false" writingsuggestions="false"></textarea>
+</div><div class="blank">
+<label for="blank-who">Who will do it next (optional)</label>
+<p class="hint" id="blank-who-hint">For example: our new part-timer, who doesn&#x27;t know the system yet.</p>
+<p class="missing" id="blank-who-missing" hidden>Fill this in first.</p>
+<textarea id="blank-who" rows="2" aria-describedby="blank-who-hint blank-who-missing" autocomplete="off" spellcheck="false" writingsuggestions="false"></textarea>
+</div>
+
+<h2>2. Copy and open my AI</h2>
+<p>Pick the one you use. The button copies the finished prompt and opens the AI in a new tab.</p>
+<div class="ais">
+<button type="button" data-ai="ChatGPT" data-url="https://chatgpt.com/">Copy and open ChatGPT</button>
+<button type="button" data-ai="Claude" data-url="https://claude.ai/new">Copy and open Claude</button>
+<button type="button" data-ai="Copilot" data-url="https://copilot.microsoft.com/">Copy and open Copilot</button>
+<button type="button" data-ai="Gemini" data-url="https://gemini.google.com/app">Copy and open Gemini</button>
+</div>
+<p id="copy-status" class="status" role="status" aria-live="polite"></p>
+<label for="prompt" class="hint">The finished prompt. It changes as you type.</label>
+<textarea id="prompt" class="prompt" readonly autocomplete="off" spellcheck="false">You are helping someone in a small office write down how they do a task, so that someone else can do it.
+
+Work like this:
+1. Use only what I wrote below. Do not add steps, tools, names, times, prices or rules that I did not mention. Keep each time and each limit with the step and the case I gave it for.
+2. Put the steps in the order in which they are done, one action in each step, starting with a verb. Use words that the next person will understand.
+3. If something is missing that the next person needs, such as where a file is or who to call, do not fill it in. Ask me about it under When to ask, with no more than five questions, the most important first. If I left the last line below empty, do not mention it.
+4. Never repeat a password, PIN, door code, card number or the place where a key is hidden, even if I wrote it. Write &quot;[ask for the password]&quot; or the matching words instead.
+5. Under What can go wrong, use only problems that I mentioned. If I mentioned none, write &quot;You didn&#x27;t mention anything. What went wrong the last few times?&quot;
+6. Write in the language that I used below, but keep the part names below in English.
+
+Answer with exactly these three parts:
+
+Steps
+A numbered list.
+
+What can go wrong
+One line for each problem, with what to do about it if I said so.
+
+When to ask
+Only the moments I mentioned when the next person should ask or call someone, and whom. If I mentioned none, write &quot;You didn&#x27;t mention any.&quot; Then, under the line &quot;To fill in first:&quot;, a short list of questions to me about what is missing. If nothing is missing, leave that line out.
+
+How I do it:
+
+
+Who will do it next:
+</textarea>
+<noscript><p>The blanks and buttons need JavaScript. Without it, copy this prompt and add your text in your AI chat.</p></noscript>
+
+<h2>3. Check this before you use it</h2>
+<ul class="checks"><li>Someone new has tried it once with you.</li><li>No password or code is in it.</li><li>The odd case is in it too.</li></ul>
+
+<footer>
+<h2>Tell us how it went</h2>
+<p><a href="mailto:info@cherrybridge.ai?subject=Cherry%20Template%200.2.0%20feedback&amp;body=Cherry%20Template%200.2.0%0A%0AWhich%20tasks%20did%20you%20use%3F%0A%0A%0AHow%20many%20times%20in%20the%20last%20two%20weeks%3F%0A%0A%0AWhere%20did%20you%20get%20stuck%2C%20if%20anywhere%3F%0A%0A%0AWhat%20did%20you%20do%20with%20the%20results%3F%0A%0A%0AOne%20thing%20you%20would%20change%3A%0A">Email your feedback</a> to info@cherrybridge.ai. It goes to Cherry Bridge only; please leave out your customers' details. Stuck? Email the same address. We answer when we can, but no response time is promised.</p>
+<script type="application/json" id="task">{"blanks": [{"id": "how", "before": "You are helping someone in a small office write down how they do a task, so that someone else can do it.\n\nWork like this:\n1. Use only what I wrote below. Do not add steps, tools, names, times, prices or rules that I did not mention. Keep each time and each limit with the step and the case I gave it for.\n2. Put the steps in the order in which they are done, one action in each step, starting with a verb. Use words that the next person will understand.\n3. If something is missing that the next person needs, such as where a file is or who to call, do not fill it in. Ask me about it under When to ask, with no more than five questions, the most important first. If I left the last line below empty, do not mention it.\n4. Never repeat a password, PIN, door code, card number or the place where a key is hidden, even if I wrote it. Write \"[ask for the password]\" or the matching words instead.\n5. Under What can go wrong, use only problems that I mentioned. If I mentioned none, write \"You didn't mention anything. What went wrong the last few times?\"\n6. Write in the language that I used below, but keep the part names below in English.\n\nAnswer with exactly these three parts:\n\nSteps\nA numbered list.\n\nWhat can go wrong\nOne line for each problem, with what to do about it if I said so.\n\nWhen to ask\nOnly the moments I mentioned when the next person should ask or call someone, and whom. If I mentioned none, write \"You didn't mention any.\" Then, under the line \"To fill in first:\", a short list of questions to me about what is missing. If nothing is missing, leave that line out.\n\nHow I do it:\n", "lead": "", "one_line": false}, {"id": "who", "before": "\n\nWho will do it next:\n", "lead": "", "one_line": false}], "end": ""}</script>
+
+<h2>Your data</h2>
+<p>Nothing you type leaves this page until you copy it and paste it into your own AI chat, under that tool&#x27;s terms. The page has no tracking and no cookies, sends nothing and stores nothing. Cherry Bridge never sees what you type.</p>
+
+<h2>How well it has been checked</h2>
+<p>Checked by Cherry Bridge before release, on made-up cases only: each prompt on six cases with a Claude model and an OpenAI model, and these pages in Chrome on a computer, at phone and desktop size, by touch and by keyboard. The first prompt was also checked in Gemini and ChatGPT for version 0.1.1.</p>
+<p>Not checked yet: the four new prompts pasted into the ChatGPT, Claude, Copilot and Gemini chats themselves, any prompt in Copilot, Safari, real phones, Mac, and anyone outside Cherry Bridge.</p>
+
+<p>Cherry Template 0.2.0 from Cherry Bridge. This link always shows the newest version; earlier versions stay in the <a href="https://github.com/josiahH-cf/cherry-template">source history</a>. The prompts are free to copy and reuse under the MIT License.</p>
+</footer>
+</main>
+<script>(function(){
+  var task=JSON.parse(document.getElementById('task').textContent);
+  var box=document.getElementById('prompt');
+  var status=document.getElementById('copy-status');
+  var fields=task.blanks.map(function(blank){return document.getElementById('blank-'+blank.id);});
+  function missing(field,yes){
+    document.getElementById(field.id+'-missing').hidden=!yes;
+    if(yes){field.setAttribute('aria-invalid','true');}else{field.removeAttribute('aria-invalid');}
+  }
+  function fill(field){
+    var parts=task.blanks.map(function(blank,i){
+      var typed=fields[i].value.trim();
+      if(blank.one_line){typed=typed.replace(/\s*\n\s*/g,', ');}
+      return blank.before+(typed?blank.lead+typed:'');
+    });
+    var seen=box.scrollTop;
+    if(field){  // measure how far down the words just typed end, to keep them in view
+      box.value=parts.slice(0,fields.indexOf(field)+1).join('');
+      box.scrollTop=box.scrollHeight;
+      seen=box.scrollTop;
+    }
+    box.value=parts.join('')+task.end;
+    box.scrollTop=seen;
+  }
+  fields.forEach(function(field){
+    field.addEventListener('input',function(){fill(field);status.textContent='';if(field.value.trim()){missing(field,false);}});
+  });
+  window.addEventListener('pageshow',function(){fill();});
+  function say(text,ai,link){
+    var a=document.createElement('a');
+    a.href=ai.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=link;
+    status.textContent=text+' ';status.appendChild(a);
+  }
+  // Copying at once, inside the press, is what lets every browser open the new tab as well.
+  function copyNow(button){
+    var ok=false;
+    box.select();box.setSelectionRange(0,box.value.length);
+    try{ok=document.execCommand('copy');}catch(error){}
+    button.focus({preventScroll:true});
+    return ok;
+  }
+  function open(ai){
+    window.open(ai.url,'_blank','noopener,noreferrer');
+    say('Copied. Now paste it into '+ai.name+' and send it. Then come back here to check the answer.',ai,ai.name+" didn't open? Open it here.");
+  }
+  function failed(ai){
+    say('Copying did not work. Select the text in the box below and copy it. Then',ai,'open '+ai.name+'.');
+  }
+  document.querySelectorAll('[data-url]').forEach(function(button){
+    var ai={name:button.dataset.ai,url:button.dataset.url};
+    button.addEventListener('click',function(){
+      var empty=fields.filter(function(field){return field.required&&!field.value.trim();});
+      fill();
+      status.textContent='';
+      empty.forEach(function(field){missing(field,true);});
+      if(empty.length){empty[0].focus();return;}
+      if(copyNow(button)){open(ai);}
+      else if(navigator.clipboard){navigator.clipboard.writeText(box.value).then(function(){open(ai);},function(){failed(ai);});}
+      else{failed(ai);}
+    });
+  });
+})();</script>
+</body>
+</html>

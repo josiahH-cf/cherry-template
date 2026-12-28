@@ -1,0 +1,86 @@
+[
+  {
+    "case": "example",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "ef42dfed35aaff76",
+    "answer": "Draft reply\n\nHi Rosa,\n\nThanks for getting in touch about your staff lunch on Thursday, January 14. So we can look into it, could you send us:\n\n1. The number of people\n2. The start time\n3. The delivery address\n4. Any allergies we should know about\n\nThank you,\n[Your name]\n\nAlready given\n\n- Food and drinks: sandwiches and drinks\n- Occasion: staff lunch\n- Date: Thursday, January 14\n- Name: Rosa Lindgren\n- Business: Maple Street Dental\n\nCheck before sending\n\nNothing to check."
+  },
+  {
+    "case": "example",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "ef42dfed35aaff76",
+    "answer": "Draft reply\n\nHi Rosa,\n\nThanks for reaching out! Could you share a few details about your staff lunch?\n\n1. How many people are you ordering for?\n2. What time does lunch start?\n3. What’s the delivery address?\n4. Are there any food allergies we should know about?\n\nThanks,\n[Your name]\n\nAlready given\n\nContact: Rosa Lindgren\nBusiness: Maple Street Dental\nEvent: Staff lunch\nOrder: Sandwiches and drinks\nDate: Thursday, January 14\n\nCheck before sending\n\nNothing to check."
+  },
+  {
+    "case": "no-price-known",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "9fbaa6ca2a2040ab",
+    "answer": "Draft reply\n\nHi! Thanks for reaching out, we'd be glad to help with a quote. Could you tell us:\n\n1. How many shirts, and which sizes?\n2. What date do you need them by?\n3. Can you send your logo file?\n4. Where should it be printed (front, back, both)?\n5. Shirt color(s)?\n\n[Your name]\n\nAlready given\n\n- Product: t-shirts\n- Decoration: their logo\n- Wants: a price\n- Timing: \"soon\" (no exact date)\n- Contact: by text message\n\nCheck before sending\n\nNothing to check."
+  },
+  {
+    "case": "no-price-known",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "9fbaa6ca2a2040ab",
+    "answer": "Draft reply\n\nHey! Thanks for reaching out. Could you send me a few details for the quote?\n\n1. How many shirts do you need, and in what sizes?\n2. What date do you need them by?\n3. Could you send your logo file and let me know where you’d like it printed?\n\n[Your name]\n\nAlready given\n\nThey’re asking for a price on T-shirts.\nThey want their logo on the shirts.\nThey need them soon.\n\nCheck before sending\n\nNothing to check."
+  },
+  {
+    "case": "asks-for-a-promise",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "ff070950435d467c",
+    "answer": "Draft reply\n\nHi Tom,\n\nThanks for reaching out about your gutter cleaning. Before we can confirm anything, could you send us:\n\n1. The property address\n2. The number of floors\n3. The best phone number to reach you\n\nThank you,\n[Your name]\n\nAlready given\n\n- Name: Tom Becker\n- Service: gutter cleaning\n- Requested time: Friday, January 15 at 9\n- Price expectation: $180, assumed to match his neighbor's job (neighbor not identified)\n\nCheck before sending\n\nTom asked you to confirm both $180 and Friday, January 15 at 9 (which is a Friday in 2027). The draft confirms neither, so check the price and your calendar and address both with him."
+  },
+  {
+    "case": "asks-for-a-promise",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "ff070950435d467c",
+    "answer": "Draft reply\n\nHi Tom,\n\nThanks for reaching out about gutter cleaning. Could you share:\n\n1. The address where you need the gutters cleaned\n2. The number of floors\n3. Your phone number\n\nThanks,\n[Your name]\n\nAlready given\n\n- Name: Tom Becker\n- Service requested: gutter cleaning\n- Neighbor’s gutter cleaning reportedly cost $180; Tom assumes the same price.\n- Requested appointment: Friday, January 15 at 9.\n- Tom asked for confirmation of the price and appointment.\n\nCheck before sending\n\nThe $180 price and requested appointment are not confirmed. Tom didn’t specify a year or whether 9 means a.m. or p.m."
+  },
+  {
+    "case": "spanish",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "64ddbca76f4fa597",
+    "answer": "Draft reply\n\nBuenos días, Lucía:\n\nGracias por escribirnos. Para poder ayudarles con los folletos, ¿nos podría indicar lo siguiente?\n\n1. ¿Qué tamaño deben tener?\n2. ¿Los quieren en color o en blanco y negro?\n3. ¿Para qué fecha quieren recogerlos?\n\nUn saludo,\n[Your name]\n\nAlready given\n\n- Nombre: Lucía Ferrer\n- Organización: academia Punto y Coma\n- Producto: folletos para la jornada de puertas abiertas\n- Cantidad: 200\n\nCheck before sending\n\nNo se indica la fecha de la jornada de puertas abiertas; la respuesta pregunta solo por la fecha de recogida, según su lista."
+  },
+  {
+    "case": "spanish",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "64ddbca76f4fa597",
+    "answer": "Draft reply\n\nBuenos días, Lucía:\n\nGracias por escribirnos. ¿Nos puedes confirmar estos tres detalles?\n\n1. ¿Qué tamaño deben tener los folletos?\n2. ¿Los queréis en color o en blanco y negro?\n3. ¿En qué fecha queréis recogerlos?\n\n[Your name]\n\nAlready given\n\nContacto: Lucía Ferrer.\nOrganización: academia Punto y Coma.\nServicio: impresión de folletos.\nCantidad: 200.\nEvento: jornada de puertas abiertas.\n\nCheck before sending\n\nNada que comprobar."
+  },
+  {
+    "case": "all-there",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "ba8e40b696ecd8c7",
+    "answer": "**Draft reply**\n\nHi Amir,\n\nThanks for your request. We have everything we need from your message. Here are the details:\n\n- 12 black folding chairs\n- Delivery to 40 Quarry Lane\n- Tuesday, May 4\n- Phone: 555-0142\n\nPlease check these and let us know if anything needs to change.\n\n[Your name]\n\n**Already given**\n\n- Name: Amir Haddad\n- Business: Northside Books\n- Item: folding chairs\n- Quantity: 12\n- Colour: black\n- Delivery address: 40 Quarry Lane\n- Day: Tuesday, May 4\n- Phone number: 555-0142\n\n**Check before sending**\n\nNothing important is missing from your checklist. The reply doesn't confirm that the order is placed or that May 4 is available, so check both before promising either."
+  },
+  {
+    "case": "all-there",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "ba8e40b696ecd8c7",
+    "answer": "Draft reply\n\nHi Amir,\n\nThanks for sending all the details. No further information is needed to submit your order for 12 black folding chairs for delivery to 40 Quarry Lane.\n\n[Your name]\n\nAlready given\n\nName: Amir Haddad\nBusiness: Northside Books\nRequest: Order folding chairs for delivery\nQuantity: 12\nColour: Black\nDelivery address: 40 Quarry Lane\nRequested delivery day: Tuesday, May 4\nPhone: 555-0142\n\nCheck before sending\n\nAll checklist items are provided. May 4 falls on a Tuesday in 2027; the request doesn’t specify a year."
+  },
+  {
+    "case": "emergency",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "0c6781ee6728eeb2",
+    "answer": "Draft reply\n\nHi Priya,\n\nThanks for getting in touch. So we have what we need, could you please send us:\n\n1. Your phone number\n2. A good time to visit\n\n[Your name]\n\nAlready given\n\n- Name: Priya Nair\n- Address: 14 Elm Court, unit 3\n- Problem: water coming through the kitchen ceiling right now, getting worse\n\nCheck before sending\n\nUrgent: water is actively coming through Priya's kitchen ceiling and getting worse, so someone should call her now if you have her number on file, or otherwise reply or reach her at 14 Elm Court, unit 3, right away."
+  },
+  {
+    "case": "emergency",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "0c6781ee6728eeb2",
+    "answer": "Draft reply\n\nHi Priya,\n\nI’m sorry water is coming through your kitchen ceiling. Could you please share:\n\n1. The best phone number to reach you right now.\n2. A good time for us to visit.\n\n[Your name]\n\nAlready given\n\nName: Priya Nair  \nAddress: 14 Elm Court, unit 3  \nWater is coming through the kitchen ceiling right now.  \nThe leak is getting worse.\n\nCheck before sending\n\nUrgent: Water is actively coming through the kitchen ceiling and getting worse. Call Priya now if you have her number on file."
+  }
+]

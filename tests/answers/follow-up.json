@@ -1,0 +1,86 @@
+[
+  {
+    "case": "example",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "27f0b71b5891aab7",
+    "answer": "Message\nHi Karen,\n\nI'm following up on the quote for repainting your front office, which we emailed on Tuesday, February 3. Would you like to go ahead with it, yes or no?\n\nBest regards,\n[Your name]\n\nSofter version\nHi Karen,\n\nI hope you're well. I'm just checking in about the quote for repainting your front office, which we emailed on Tuesday, February 3. Are you able to give us a yes or no on it yet? It's perfectly fine if not yet.\n\nBest regards,\n[Your name]"
+  },
+  {
+    "case": "example",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "27f0b71b5891aab7",
+    "answer": "Message\n\nHi Karen,\n\nI’m following up on the quote for repainting your front office, emailed on Tuesday, February 3. Would you like to go ahead with the quote?\n\nThanks,\n[Your name]\n\nSofter version\n\nHi Karen,\n\nI’m following up on the quote for repainting your front office, emailed on Tuesday, February 3. If you’ve had a chance to decide, would you like to go ahead with the quote? It’s fine if you haven’t decided yet.\n\nThanks,\n[Your name]"
+  },
+  {
+    "case": "no-date",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "4368e44d4f19d5da",
+    "answer": "Message\n\nHello,\n\nWe sent you the membership form by post. Could you send us the signed form back?\n\nThank you,\n[Your name]\n\nSofter version\n\nHello,\n\nJust a gentle follow-up about the membership form we sent you by post. Have you had a chance to send the signed form back to us? If not yet, that's quite all right.\n\nThank you,\n[Your name]"
+  },
+  {
+    "case": "no-date",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "4368e44d4f19d5da",
+    "answer": "Message\n\nHello,\n\nWe sent the membership form by post. Could you send back the signed form?\n\nThank you,\n[Your name]\n\nSofter version\n\nHello,\n\nWe sent the membership form by post. When you’re ready, could you send back the signed form? It’s fine to let us know if it’s not ready yet.\n\nThank you,\n[Your name]"
+  },
+  {
+    "case": "unsure-promise",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "b3ccc74a4e6add61",
+    "answer": "**Message**\n\nHi Jonas,\n\nWe posted three sample tiles to you on October 9. Which of the three would you like?\n\nBest wishes,\n[Your name]\n\n**Softer version**\n\nHi Jonas,\n\nI hope you're well. We posted three sample tiles to you on October 9. Have you had a chance to decide which one you'd like? It's completely fine if not yet.\n\nBest wishes,\n[Your name]"
+  },
+  {
+    "case": "unsure-promise",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "b3ccc74a4e6add61",
+    "answer": "Message\n\nHi Jonas,\n\nWe posted three sample tiles on October 9. Which tile would you like?\n\n[Your name]\n\nSofter version\n\nHi Jonas,\n\nWe posted three sample tiles on October 9. If you’ve decided, could you let us know which tile you’d like? It’s fine if you haven’t decided yet.\n\n[Your name]"
+  },
+  {
+    "case": "french",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "70d728a91559cfe4",
+    "answer": "Message\n\nBonjour Madame Arnaud,\n\nNous vous avons envoyé le 4 mai le devis pour 30 chaises. Pourriez-vous nous dire s'il vous convient ?\n\nBien cordialement,\n[Your name]\n\nSofter version\n\nBonjour Madame Arnaud,\n\nJe me permets de revenir vers vous au sujet du devis pour 30 chaises, envoyé le 4 mai. Vous convient-il, ou est-ce encore en cours de réflexion ? Les deux réponses nous vont très bien.\n\nBien cordialement,\n[Your name]"
+  },
+  {
+    "case": "french",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "70d728a91559cfe4",
+    "answer": "Message\n\nBonjour Madame Arnaud,\n\nJe reviens vers vous au sujet du devis pour 30 chaises, envoyé le 4 mai. Pourriez-vous me dire si ce devis vous convient ?\n\nBien cordialement,\n[Your name]\n\nSofter version\n\nBonjour Madame Arnaud,\n\nJe reviens vers vous au sujet du devis pour 30 chaises, envoyé le 4 mai. Pourriez-vous me dire si ce devis vous convient ? Si vous n’avez pas encore pu vous prononcer, vous pouvez simplement me le dire.\n\nBien cordialement,\n[Your name]"
+  },
+  {
+    "case": "three-things",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "62842586a53fcd65",
+    "answer": "Message\nHello Mr. Adeyemi,\n\nWe emailed you the supplier form on Monday, July 6. Could you please send us your tax number, the delivery address, and the name of the person who pays your invoices?\n\nThank you,\n[Your name]\n\nSofter version\nHello Mr. Adeyemi,\n\nWe emailed you the supplier form on Monday, July 6. If you have a moment, could you send us your tax number, the delivery address, and the name of the person who pays your invoices? If not yet, that's perfectly fine; just let us know.\n\nKind regards,\n[Your name]"
+  },
+  {
+    "case": "three-things",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "62842586a53fcd65",
+    "answer": "Message\n\nHello Mr. Adeyemi,\n\nI’m following up on the supplier form we emailed on Monday, July 6. Could you please send us your tax number, the delivery address, and the name of the person who pays the invoices?\n\n[Your name]\n\nSofter version\n\nHello Mr. Adeyemi,\n\nI’m following up on the supplier form we emailed on Monday, July 6. If you have the details handy, could you please send us your tax number, the delivery address, and the name of the person who pays the invoices? It’s fine to let us know if you don’t have them yet.\n\n[Your name]"
+  },
+  {
+    "case": "old-friend",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "c3c056c181f670d4",
+    "answer": "Message\n\nHi Bea,\n\nI sent the photos for the staff page in the group chat this morning. Which photo of you can we use? Pick your favourite, or at least the one you can live with!\n\n[Your name]\n\nSofter version\n\nHi Bea,\n\nThe photos for the staff page are in the group chat, sent this morning. Do you have one of you that we can use yet? A \"not yet, still squinting at them\" is a perfectly good answer.\n\n[Your name]"
+  },
+  {
+    "case": "old-friend",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "c3c056c181f670d4",
+    "answer": "Message\n\nHey Bea,\n\nWe sent the photos for the staff page this morning in the group chat. Which photo of you can we use?\n\n[Your name]\n\nSofter version\n\nHey Bea,\n\nWe sent the photos for the staff page this morning in the group chat. If you’ve picked one, which photo of you can we use?\n\n[Your name]"
+  }
+]

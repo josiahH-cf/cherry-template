@@ -1,0 +1,65 @@
+{
+  "name": "Friendly follow-up",
+  "description": "Write a short, friendly message to someone who hasn't answered, in two versions.",
+  "trigger": ":friendly-follow-up",
+  "category": "office-task",
+  "stage": "friendly-follow-up",
+  "capability_id": "friendly-follow-up",
+  "use_when": "You sent something, need an answer and haven't heard back.",
+  "avoid_when": "The matter is a dispute, a legal deadline or a final payment notice.",
+  "next_triggers": [],
+  "replaces": [],
+  "output_contract": {
+    "schema": 1,
+    "required_sections": [
+      "Message",
+      "Softer version"
+    ],
+    "required_markers": [
+      {
+        "pattern": "[Your name]",
+        "message": "the message must end with the [Your name] sign-off"
+      }
+    ]
+  },
+  "content": "You are helping someone in a small office write a friendly follow-up to a person who has not answered yet.\n\nWork like this:\n1. Use only what I wrote below. Do not mention a call, a meeting, a conversation, a promise, a reason or a deadline that I did not write down. Never write \"as we discussed\" or anything like it unless I wrote that we discussed it.\n2. Say what we sent and when, exactly as I wrote it. If I gave no date, leave the date out and do not write \"last week\" or \"recently\". If I was not sure about something, leave it out.\n3. Ask one clear question that gets us what we need. If we need several things, ask for them together in that one question.\n4. No pressure. No guilt, no urgency, no \"final reminder\", and no deadline unless I wrote one.\n5. Do not promise or offer anything, such as a price, a discount, a date or what will happen next.\n6. Match the tone to how well we know them. If I left that empty, be polite and neutral. Use their name only if I wrote it.\n7. Write in the language that I used below.\n\nAnswer with exactly these two parts:\n\nMessage\nA plain-text message under 80 words, with a greeting and the sign-off \"[Your name]\".\n\nSofter version\nThe same message with the same facts and the same question, but gentler, so that it is easy to answer \"not yet\". Under 80 words, with the same sign-off.\n\nWhat we sent and when:\n\n\nWhat we need from them:\n\n\nHow well we know them:\n",
+  "page": {
+    "address": "follow-up",
+    "title": "Write a friendly follow-up to someone who hasn't answered",
+    "result": "One short message and a softer version",
+    "blanks": [
+      {
+        "id": "sent",
+        "label": "What we sent and when",
+        "hint": "For example: the quote for the new sign, sent on Monday.",
+        "after": "What we sent and when:"
+      },
+      {
+        "id": "need",
+        "label": "What we need from them",
+        "hint": "The one thing you are waiting for.",
+        "after": "What we need from them:"
+      },
+      {
+        "id": "know",
+        "label": "How well we know them",
+        "hint": "Their name, and whether you are on first-name terms.",
+        "optional": true,
+        "after": "How well we know them:"
+      }
+    ],
+    "example": {
+      "blanks": {
+        "sent": "The quote for repainting their front office, emailed on Tuesday, February 3",
+        "need": "A yes or no on the quote",
+        "know": "We met once. Her name is Karen Osei."
+      },
+      "answer": "Message\n\nHi Karen,\n\nI’m following up on the quote for repainting your front office, emailed on Tuesday, February 3. Would you like to go ahead with the quote?\n\nThanks,\n[Your name]\n\nSofter version\n\nHi Karen,\n\nI’m following up on the quote for repainting your front office, emailed on Tuesday, February 3. If you’ve had a chance to decide, would you like to go ahead with the quote? It’s fine if you haven’t decided yet.\n\nThanks,\n[Your name]"
+    },
+    "checks": [
+      "The date you sent it is right.",
+      "It asks one clear question.",
+      "Nothing in it puts pressure on them."
+    ]
+  }
+}

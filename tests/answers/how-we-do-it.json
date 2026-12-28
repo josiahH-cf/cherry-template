@@ -1,0 +1,86 @@
+[
+  {
+    "case": "example",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "fc4b1386b0617ff1",
+    "answer": "**Steps**\n1. Order the bread on Wednesday, before noon. If there is a holiday and the bakery is closed, order on Tuesday instead.\n2. Open the order sheet in the shared folder.\n3. Check how many rolls were left over last week.\n4. Change the numbers on the order sheet.\n5. Save the order sheet.\n6. Email the order sheet to Greta at the bakery.\n7. Call Greta if she hasn't answered by 3.\n\n**What can go wrong**\n- Greta hasn't answered by 3: call her.\n- The bakery is closed for a holiday: order on Tuesday.\n\n**When to ask**\n- If Greta hasn't answered your email by 3, call her.\n\nTo fill in first:\n1. How should they decide the new numbers based on the rolls left over?\n2. Where do they find how many rolls were left over last week?\n3. What is the order sheet called, and where is the shared folder?\n4. What are Greta's email address and phone number?\n5. In a holiday week, what time on Tuesday should the order be sent by?"
+  },
+  {
+    "case": "example",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "fc4b1386b0617ff1",
+    "answer": "Steps\n1. Open the bread order sheet in the shared folder. Order on Wednesday before noon, or on Tuesday if the bakery is closed for a holiday.\n2. Check how many rolls were left over last week.\n3. Change the quantities on the order sheet.\n4. Save the order sheet.\n5. Email the order sheet to Greta at the bakery.\n\nWhat can go wrong\nThe bakery is closed for a holiday: order on Tuesday instead.\nGreta hasn’t answered by 3: call her.\n\nWhen to ask\nIf Greta hasn’t answered by 3, call her.\n\nTo fill in first:\n- Where in the shared folder is the bread order sheet?\n- Where do I find how many rolls were left over last week?\n- How do I use the leftover count to decide how many rolls to order?\n- What are Greta’s email address and phone number?\n- On holiday weeks, what time on Tuesday should I order, and does the 3 o’clock callback apply that day too?"
+  },
+  {
+    "case": "the-usual-place",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "9e55cc5547ee4066",
+    "answer": "**Steps**\n1. Count the cash in the till.\n2. Write the total on the sheet.\n3. Put the cash in the blue bag.\n4. Take the blue bag to the usual place.\n\n**What can go wrong**\n- The total is off by more than 5 dollars: tell Helen.\n\n**When to ask**\n- Tell Helen if the total is off by more than 5 dollars.\n\nTo fill in first:\n1. Where is \"the usual place\"? The weekend team may not know it.\n2. What should the total be compared with to tell whether it is off, and where do they find that figure?\n3. How should they reach Helen on a weekend, and should they tell her right away?\n4. Where do they find the sheet?\n5. Where do they find the blue bag?"
+  },
+  {
+    "case": "the-usual-place",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "9e55cc5547ee4066",
+    "answer": "Steps\n1. Count the cash.\n2. Write the total on the sheet.\n3. Put the cash in the blue bag.\n4. Take the blue bag to the usual place.\n\nWhat can go wrong\nThe total is off by more than 5 dollars: tell Helen.\n\nWhen to ask\nTell Helen if the total is off by more than 5 dollars.\n\nTo fill in first:\n- What should the weekend team compare the cash total with?\n- Where should they take the blue bag?\n- How should they contact Helen?\n- Where are the sheet and the blue bag kept?"
+  },
+  {
+    "case": "password-inside",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "1e4716aa851fa8ab",
+    "answer": "**Steps**\n\n1. Get the cabinet key from [ask where the key is kept].\n2. Check how much toner is left in the cabinet.\n3. Log in to the supplier site with the user name \"frontdesk\" and [ask for the password].\n4. Put two black toners in the basket.\n5. Press \"Order\".\n6. Look for the confirmation in the office mailbox.\n\n**What can go wrong**\n\nYou didn't mention anything. What went wrong the last few times?\n\n**When to ask**\n\nYou didn't mention any.\n\nTo fill in first:\n\n1. How much toner should be left when they place an order?\n2. Which supplier site is it, and where can they find it?\n3. Which black toner should they order (name or item number)?\n4. Whom should they ask for the cabinet key and the password?\n5. Whom should they contact if something goes wrong, such as no confirmation arriving?"
+  },
+  {
+    "case": "password-inside",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "1e4716aa851fa8ab",
+    "answer": "Steps\n1. Get the cabinet key from [ask where the key is kept].\n2. Check how much toner is left in the cabinet.\n3. Log in to the supplier site with the username `frontdesk` and [ask for the password].\n4. Put two black toner cartridges in the basket.\n5. Press Order.\n\nThe confirmation comes to the office mailbox.\n\nWhat can go wrong\nYou didn't mention anything. What went wrong the last few times?\n\nWhen to ask\nYou didn't mention any.\n\nTo fill in first:\n- What is the supplier site address?\n- Which black toner cartridge should the front desk order?\n- Who can tell the front desk where to find the cabinet key and how to get the supplier password?"
+  },
+  {
+    "case": "no-problems-named",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "7893b59923d9f944",
+    "answer": "**Steps**\n\n1. Get the post from the box at 10.\n2. Open all the post except what says \"personal\".\n3. Stamp the date on the post you opened.\n4. Put the invoices in the red tray.\n5. Put the rest of the opened post in the grey tray.\n\n**What can go wrong**\n\nYou didn't mention anything. What went wrong the last few times?\n\n**When to ask**\n\nYou didn't mention any.\n\nTo fill in first:\n\n1. What should they do with post marked \"personal\": is it date-stamped, and where does it go?\n2. Where is the post box, and do they need anything to open it?\n3. Where are the date stamp and the red and grey trays?\n4. Who should they ask if they're unsure about a piece of post, for example whether it's an invoice?"
+  },
+  {
+    "case": "no-problems-named",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "7893b59923d9f944",
+    "answer": "Steps\n1. Collect the post from the box at 10.\n2. Open everything except post marked “personal.”\n3. Stamp the date on the post.\n4. Put invoices in the red tray.\n5. Put the rest of the post in the grey tray.\n\nWhat can go wrong\nYou didn't mention anything. What went wrong the last few times?\n\nWhen to ask\nYou didn't mention any.\n\nTo fill in first:\n- Where is the post box?\n- Does post marked “personal” get date-stamped and put in the grey tray?\n- Where are the date stamp and the trays?"
+  },
+  {
+    "case": "french",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "c89196feb89cd782",
+    "answer": "**Steps**\n\n1. Éteindre le chauffage (le vendredi à 17 h, pour fermer le bureau).\n2. Fermer les fenêtres.\n3. Vider la machine à café.\n4. Mettre l'alarme.\n\n**What can go wrong**\n\n- L'alarme sonne : appeler Bruno.\n\n**When to ask**\n\n- Si l'alarme sonne, appeler Bruno.\n\nTo fill in first:\n\n1. Quel est le numéro de Bruno, et qui appeler s'il ne répond pas ?\n2. Comment met-on l'alarme, où se trouve le boîtier, et auprès de qui le stagiaire doit-il demander le code s'il en faut un ? (N'écrivez pas le code ici.)\n3. Le stagiaire doit-il fermer une porte à clé en partant, et si oui, auprès de qui obtenir la clé ?"
+  },
+  {
+    "case": "french",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "c89196feb89cd782",
+    "answer": "Steps\n\n1. Le vendredi à 17 h, éteignez le chauffage.\n2. Fermez les fenêtres.\n3. Videz la machine à café.\n4. Activez l’alarme.\n\nWhat can go wrong\n\nSi l’alarme sonne, appelez Bruno.\n\nWhen to ask\n\nAppelez Bruno si l’alarme sonne.\n\nTo fill in first:\n- À quel numéro le stagiaire peut-il joindre Bruno ?\n- Comment le stagiaire doit-il activer l’alarme ?"
+  },
+  {
+    "case": "the-odd-case",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "49b116036a2b8ded",
+    "answer": "**Steps**\n1. Check the receipt.\n2. Look whether the item is unused.\n3. Ask Helen what to do if it is a birthday gift, as this is a special case.\n4. Ask Helen for her yes if there is a receipt and the refund is above 50 dollars.\n5. Give the money back the same way the customer paid, if they have a receipt (up to 50 dollars you can do this alone; above that only with Helen's yes).\n6. Give only a voucher if the customer has no receipt.\n\n**What can go wrong**\n- The customer has no receipt: they only get a voucher, not money.\n\n**When to ask**\n- The refund is above 50 dollars: Helen has to say yes.\n- The return is a birthday gift: ask Helen.\n\nTo fill in first:\n1. What should the assistant do if the item has been used?\n2. How can they reach Helen, and what should they do if she isn't available?\n3. How do they make out a voucher, and for what amount?\n4. Does a voucher above 50 dollars also need Helen's yes?"
+  },
+  {
+    "case": "the-odd-case",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "49b116036a2b8ded",
+    "answer": "Steps\n1. Check the receipt.\n2. Check whether the item is unused.\n3. Give a voucher if there’s no receipt.\n4. Get Helen’s approval before giving a refund over $50.\n5. Refund the customer the same way they paid. You can give refunds of $50 or less on your own.\n\nWhat can go wrong\nThere’s no receipt — give a voucher only.\nThe item has been used.\n\nWhen to ask\nAsk Helen to approve a refund over $50.\nAsk Helen how to handle a birthday gift return.\n\nTo fill in first:\n- What should the assistant do if the item has been used?\n- Where does the assistant get a voucher, and how do they issue it?\n- How should the assistant contact Helen?"
+  }
+]

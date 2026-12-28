@@ -1,31 +1,38 @@
 {
   "id": "cherry-template",
   "name": "Cherry Template",
-  "version": "0.1.1",
-  "template": "templates/reply-to-incomplete-request.json",
-  "title": "Reply to a request that's missing details",
-  "lead": "Paste one customer request into the AI chat you already use and get back a short reply that asks only for what you still need.",
-  "minutes": 2,
-  "needs": [
-    "An AI chat you already use, such as ChatGPT, Gemini, Claude or Copilot.",
-    "One real request from this week that left out details you need: an email, web form or message."
+  "version": "0.2.0",
+  "tasks": [
+    "templates/reply-to-incomplete-request.json",
+    "templates/what-changed.json",
+    "templates/friendly-follow-up.json",
+    "templates/meeting-notes.json",
+    "templates/how-we-do-it.json"
   ],
+  "title": "Five office tasks you can finish with the AI you already have",
+  "lead": "Pick a task you do every week, fill in the blanks, and get something you can use after a short check.",
   "steps": [
-    "Select \"Copy the prompt\" below.",
-    "Open your AI chat and paste it.",
-    "Under it, paste the request. Leave out anything your company does not allow in AI tools.",
-    "Optional: add a line such as \"We need: date, quantity, delivery address\" with what you always ask for.",
-    "Check the draft, fix anything wrong, then send it the way you normally reply."
+    "Pick a task above. Each one starts with a finished example.",
+    "Fill in the blanks. Leave out anything your company does not allow in AI tools.",
+    "Press the button for your AI. It copies the finished prompt and opens the AI.",
+    "Paste it into the chat and send it.",
+    "Check the answer against the three points on the task page. Then use it."
   ],
-  "useful_result": "A reply you could send with small edits that asks only for the missing details and makes nothing up.",
-  "checked": "Checked by Cherry Bridge before release, on made-up requests only: the prompt in Gemini, ChatGPT, Claude and an OpenAI model, and this page in Chrome at phone, tablet and laptop sizes.",
-  "not_checked": "Not checked yet: Copilot, Safari, real phones, Mac, and anyone outside Cherry Bridge.",
+  "ais": [
+    {"name": "ChatGPT", "url": "https://chatgpt.com/"},
+    {"name": "Claude", "url": "https://claude.ai/new"},
+    {"name": "Copilot", "url": "https://copilot.microsoft.com/"},
+    {"name": "Gemini", "url": "https://gemini.google.com/app"}
+  ],
+  "data": "Nothing you type leaves this page until you copy it and paste it into your own AI chat, under that tool's terms. The page has no tracking and no cookies, sends nothing and stores nothing. Cherry Bridge never sees what you type.",
+  "checked": "Checked by Cherry Bridge before release, on made-up cases only: each prompt on six cases with a Claude model and an OpenAI model, and these pages in Chrome on a computer, at phone and desktop size, by touch and by keyboard. The first prompt was also checked in Gemini and ChatGPT for version 0.1.1.",
+  "not_checked": "Not checked yet: the four new prompts pasted into the ChatGPT, Claude, Copilot and Gemini chats themselves, any prompt in Copilot, Safari, real phones, Mac, and anyone outside Cherry Bridge.",
   "feedback_address": "info@cherrybridge.ai",
   "feedback_questions": [
-    "What did you try it on?",
+    "Which tasks did you use?",
+    "How many times in the last two weeks?",
     "Where did you get stuck, if anywhere?",
-    "Did you get a useful result, and what did it let you do?",
-    "Would you use it again?",
+    "What did you do with the results?",
     "One thing you would change:"
   ],
   "source_url": "https://github.com/josiahH-cf/cherry-template"

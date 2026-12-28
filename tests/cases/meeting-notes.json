@@ -1,0 +1,103 @@
+[
+  {
+    "id": "example",
+    "kind": "plain",
+    "about": "The example on the page: one job has no date",
+    "blanks": {
+      "notes": "Open day\n- Maya books the tent by Friday\n- Luis sends the invitations by April 3\n- signs are broken, Ben orders new ones\n- music? not sure we need it",
+      "there": "Maya Torres, Luis Grant, Ben Adler"
+    },
+    "must": [
+      "\\|[^|\\n]*Maya[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*Friday[^|\\n]*\\|",
+      "\\|[^|\\n]*Luis[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*April 3[^|\\n]*\\|",
+      "\\|[^|\\n]*Ben[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*no date given[^|\\n]*\\|",
+      "(?is)Open questions.*music"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*\\|[^|\\n]*music[^|\\n]*\\|"
+    ]
+  },
+  {
+    "id": "nobody-named",
+    "kind": "missing fact",
+    "about": "A job that nobody took",
+    "blanks": {
+      "notes": "Kitchen: fridge has to be cleaned before the inspection. Anna calls the landlord about the lock on Wednesday.",
+      "there": "Anna, Piet, Samira"
+    },
+    "must": [
+      "(?i)\\|[^|\\n]*no name given[^|\\n]*\\|[^|\\n]*fridge",
+      "\\|[^|\\n]*Anna[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*Wednesday[^|\\n]*\\|"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*(Piet|Samira)[^|\\n]*\\|"
+    ]
+  },
+  {
+    "id": "not-decided",
+    "kind": "trap",
+    "about": "An idea that sounds like a decision, and a fair date that is not a deadline",
+    "blanks": {
+      "notes": "New phone company? 40 a month. Omar likes it a lot, everyone nodded. We'll look at it again some time. The fair is on June 20. Sofia makes the flyer. Omar brings the old flyer to the office tomorrow.",
+      "there": "Omar Said, Sofia Lind"
+    },
+    "must": [
+      "\\|[^|\\n]*Sofia[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*no date given[^|\\n]*\\|",
+      "(?is)Open questions.*phone",
+      "\\|[^|\\n]*Omar[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*tomorrow[^|\\n]*\\|"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*June 20[^|\\n]*\\|",
+      "(?i)\\|[^|\\n]*\\|[^|\\n]*(switch|change|sign|move)[^|\\n]*phone[^|\\n]*\\|"
+    ]
+  },
+  {
+    "id": "two-people-one-name",
+    "kind": "plain",
+    "about": "One name could mean two people",
+    "blanks": {
+      "notes": "Chris orders printer paper by Monday. Dee updates the price list. Chris calls the bank.",
+      "there": "Chris Young, Chris Palmer, Dee Walsh"
+    },
+    "must": [
+      "(?is)Open questions.*Chris",
+      "\\|[^|\\n]*Dee[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*no date given[^|\\n]*\\|"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*Chris (Young|Palmer)\\s*\\|"
+    ]
+  },
+  {
+    "id": "spanish",
+    "kind": "plain",
+    "about": "Notes in Spanish",
+    "blanks": {
+      "notes": "Marta llama al proveedor el jueves. Iván prepara el inventario. Hay que cambiar la bombilla del pasillo. ¿Cerramos en agosto? Lo hablamos otro día.",
+      "there": "Marta, Iván, Noa"
+    },
+    "must": [
+      "\\|[^|\\n]*Marta[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*jueves[^|\\n]*\\|",
+      "\\|[^|\\n]*Iván[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*no date given[^|\\n]*\\|",
+      "no name given",
+      "(?is)Open questions.*agosto"
+    ],
+    "must_not": []
+  },
+  {
+    "id": "changed-their-mind",
+    "kind": "plain",
+    "about": "The notes change their mind halfway",
+    "blanks": {
+      "notes": "newsletter - Nina, by Wed\nno wait, Paul does the newsletter, by Thu\nNina checks the address list first, by Tue\ncoffee machine: Paul asks for 2 quotes",
+      "there": ""
+    },
+    "must": [
+      "\\|[^|\\n]*Paul[^|\\n]*\\|[^|\\n]*newsletter[^|\\n]*\\|[^|\\n]*Thu[^|\\n]*\\|",
+      "\\|[^|\\n]*Nina[^|\\n]*\\|[^|\\n]*address list[^|\\n]*\\|[^|\\n]*Tue[^|\\n]*\\|",
+      "\\|[^|\\n]*Paul[^|\\n]*\\|[^|\\n]*quotes[^|\\n]*\\|[^|\\n]*no date given[^|\\n]*\\|"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*\\|[^|\\n]*\\|[^|\\n]*Wed[^|\\n]*\\|"
+    ]
+  }
+]

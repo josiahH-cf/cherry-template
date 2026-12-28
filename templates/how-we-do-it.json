@@ -1,0 +1,53 @@
+{
+  "name": "How we do it",
+  "description": "Turn your own description of a task into steps that someone else can follow.",
+  "trigger": ":how-we-do-it",
+  "category": "office-task",
+  "stage": "write-down-how-we-do-it",
+  "capability_id": "write-down-how-we-do-it",
+  "use_when": "Someone else has to do a task that so far only you know how to do.",
+  "avoid_when": "A mistake could hurt someone or break the law, so an expert has to write the instructions.",
+  "next_triggers": [],
+  "replaces": [],
+  "output_contract": {
+    "schema": 1,
+    "required_sections": [
+      "Steps",
+      "What can go wrong",
+      "When to ask"
+    ]
+  },
+  "content": "You are helping someone in a small office write down how they do a task, so that someone else can do it.\n\nWork like this:\n1. Use only what I wrote below. Do not add steps, tools, names, times, prices or rules that I did not mention. Keep each time and each limit with the step and the case I gave it for.\n2. Put the steps in the order in which they are done, one action in each step, starting with a verb. Use words that the next person will understand.\n3. If something is missing that the next person needs, such as where a file is or who to call, do not fill it in. Ask me about it under When to ask, with no more than five questions, the most important first. If I left the last line below empty, do not mention it.\n4. Never repeat a password, PIN, door code, card number or the place where a key is hidden, even if I wrote it. Write \"[ask for the password]\" or the matching words instead.\n5. Under What can go wrong, use only problems that I mentioned. If I mentioned none, write \"You didn't mention anything. What went wrong the last few times?\"\n6. Write in the language that I used below, but keep the part names below in English.\n\nAnswer with exactly these three parts:\n\nSteps\nA numbered list.\n\nWhat can go wrong\nOne line for each problem, with what to do about it if I said so.\n\nWhen to ask\nOnly the moments I mentioned when the next person should ask or call someone, and whom. If I mentioned none, write \"You didn't mention any.\" Then, under the line \"To fill in first:\", a short list of questions to me about what is missing. If nothing is missing, leave that line out.\n\nHow I do it:\n\n\nWho will do it next:\n",
+  "page": {
+    "address": "how-we-do-it",
+    "title": "Write down how we do a task, so someone else can do it",
+    "result": "Steps, what can go wrong, when to ask",
+    "blanks": [
+      {
+        "id": "how",
+        "label": "How you do it, in your own words",
+        "hint": "Write it the way you would tell a colleague. Leave passwords out.",
+        "after": "How I do it:"
+      },
+      {
+        "id": "who",
+        "label": "Who will do it next",
+        "hint": "For example: our new part-timer, who doesn't know the system yet.",
+        "optional": true,
+        "after": "Who will do it next:"
+      }
+    ],
+    "example": {
+      "blanks": {
+        "how": "Every Wednesday before noon I order the bread. I open the order sheet in the shared folder, look at how many rolls were left over last week, change the numbers, save it and email it to Greta at the bakery. If Greta hasn't answered by 3 I call her. When there is a holiday the bakery is closed, then I order on Tuesday.",
+        "who": "Our new part-timer, first week here"
+      },
+      "answer": "Steps\n1. Open the bread order sheet in the shared folder. Order on Wednesday before noon, or on Tuesday if the bakery is closed for a holiday.\n2. Check how many rolls were left over last week.\n3. Change the quantities on the order sheet.\n4. Save the order sheet.\n5. Email the order sheet to Greta at the bakery.\n\nWhat can go wrong\nThe bakery is closed for a holiday: order on Tuesday instead.\nGreta hasn’t answered by 3: call her.\n\nWhen to ask\nIf Greta hasn’t answered by 3, call her.\n\nTo fill in first:\n- Where in the shared folder is the bread order sheet?\n- Where do I find how many rolls were left over last week?\n- How do I use the leftover count to decide how many rolls to order?\n- What are Greta’s email address and phone number?\n- On holiday weeks, what time on Tuesday should I order, and does the 3 o’clock callback apply that day too?"
+    },
+    "checks": [
+      "Someone new has tried it once with you.",
+      "No password or code is in it.",
+      "The odd case is in it too."
+    ]
+  }
+}

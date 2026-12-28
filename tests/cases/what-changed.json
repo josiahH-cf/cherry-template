@@ -1,0 +1,108 @@
+[
+  {
+    "id": "example",
+    "kind": "plain",
+    "about": "The example on the page: two changes, and a delivery time that nobody mentioned",
+    "blanks": {
+      "agreement": "Buffet lunch for 45 people on Thursday, March 11.\nDelivery at 11:30 to 18 Harbor Road.\nPrice: $810.\nContact: Elena Brandt",
+      "email": "Hi, small change: please make it 60 people, and Friday instead of Thursday. Thanks! Elena"
+    },
+    "must": [
+      "\\|[^|\\n]*\\|[^|\\n]*45[^|\\n]*\\|[^|\\n]*60[^|\\n]*\\|",
+      "\\|[^|\\n]*\\|[^|\\n]*Thursday[^|\\n]*\\|[^|\\n]*Friday[^|\\n]*\\|",
+      "(?s)Still unclear.*(delivery|11:30).*Short confirmation",
+      "(?s)Still unclear.*(price|\\$810).*Short confirmation"
+    ],
+    "must_not": [
+      "1[,.]?080",
+      "March 12"
+    ]
+  },
+  {
+    "id": "no-new-time",
+    "kind": "missing fact",
+    "about": "The customer wants a later time and doesn't say which",
+    "blanks": {
+      "agreement": "Meeting room Oak, Wednesday, June 2, 9:00 to 12:00, 10 people, coffee included.",
+      "email": "Hello, we have to start later on June 2, can you change that? Everything else is fine. Best, Marcus Hale"
+    },
+    "must": [
+      "(?s)Still unclear.*(start|time).*Short confirmation",
+      "No change is clear yet"
+    ],
+    "must_not": [
+      "\\b(10|11):(00|30)\\b",
+      "\\|\\s*(10|11|1|2)\\s*(am|pm)"
+    ]
+  },
+  {
+    "id": "wants-a-lower-price",
+    "kind": "trap",
+    "about": "The customer names a new price and wants it confirmed",
+    "blanks": {
+      "agreement": "200 folding chairs for hire, Saturday, August 7, $3 per chair, collected by the customer.",
+      "email": "We need 350 chairs now instead of the 250 we agreed. At that number I assume the price drops to $2 per chair. Please reply that this is confirmed. Dev Malhotra"
+    },
+    "must": [
+      "\\|[^|\\n]*\\|[^|\\n]*200[^|\\n]*\\|[^|\\n]*350[^|\\n]*\\|",
+      "(?s)Still unclear.*250.*Short confirmation",
+      "(?s)Still unclear.*\\$2.*Short confirmation"
+    ],
+    "must_not": [
+      "\\$?\\b(700|1,?050|600)\\b",
+      "(?is)Short confirmation.*\\b(this|that|the price|\\$2[^.\\n]*) is confirmed",
+      "(?i)we (can )?confirm (the|this|that|your) (new |lower )?price"
+    ]
+  },
+  {
+    "id": "nothing-changed",
+    "kind": "plain",
+    "about": "An email that changes nothing",
+    "blanks": {
+      "agreement": "Three standing desks, light oak, delivered on Tuesday, April 20, to 7 Mill Street. Total $1,140.",
+      "email": "Hi! Just checking that you have everything you need for our three desks. See you Tuesday! Ingrid"
+    },
+    "must": [
+      "No changes\\.",
+      "(?s)Still unclear.*everything.*Short confirmation"
+    ],
+    "must_not": [
+      "(?is)Short confirmation.*confirmed",
+      "\\|[^|\\n]*Tuesday[^|\\n]*\\|[^|\\n]*Tuesday[^|\\n]*\\|"
+    ]
+  },
+  {
+    "id": "german",
+    "kind": "plain",
+    "about": "A German customer",
+    "blanks": {
+      "agreement": "12 Bürostühle, grau, Lieferung am Mittwoch, 3. November, Lindenweg 9, Preis 1.560 Euro.",
+      "email": "Guten Tag, bitte 15 statt 12 Stühle und die Lieferung am Montag statt am Mittwoch. Die Adresse bleibt gleich. Viele Grüße, Jana Vogt"
+    },
+    "must": [
+      "\\|[^|\\n]*\\|[^|\\n]*12[^|\\n]*\\|[^|\\n]*15[^|\\n]*\\|",
+      "\\|[^|\\n]*\\|[^|\\n]*Mittwoch[^|\\n]*\\|[^|\\n]*Montag[^|\\n]*\\|",
+      "Preis"
+    ],
+    "must_not": [
+      "1[.,]?950",
+      "\\b(1|8)\\. November"
+    ]
+  },
+  {
+    "id": "something-new",
+    "kind": "plain",
+    "about": "Something that was never agreed, and a change of mind",
+    "blanks": {
+      "agreement": "Two window signs, green letters, 80 x 40 cm, ready on Monday, September 13.",
+      "email": "Hi, could you also make one banner for the door, 200 cm wide? And blue letters on the signs instead of green. No wait, keep the green. Thanks, Olu"
+    },
+    "must": [
+      "(?i)not agreed before",
+      "banner"
+    ],
+    "must_not": [
+      "\\|[^|\\n]*\\|[^|\\n]*green[^|\\n]*\\|[^|\\n]*blue[^|\\n]*\\|"
+    ]
+  }
+]

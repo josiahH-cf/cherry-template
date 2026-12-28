@@ -1,0 +1,86 @@
+[
+  {
+    "case": "example",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "9294be1118d5327a",
+    "answer": "**Who does what by when**\n\n| Who | What | By when |\n|---|---|---|\n| Maya | Book the tent | Friday |\n| Luis | Send the invitations | April 3 |\n| Ben | Order new signs (the current ones are broken) | no date given |\n\n**Open questions**\n\n1. Ordering new signs: no date given. By when should Ben order them?\n2. Music: it is not decided whether it is needed."
+  },
+  {
+    "case": "example",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "9294be1118d5327a",
+    "answer": "## Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Maya Torres | Book the tent | Friday |\n| Luis Grant | Send the invitations | April 3 |\n| Ben Adler | Order new signs | no date given |\n\n## Open questions\n\n1. When does Ben Adler need to order the new signs?\n2. Is music needed for the open day?"
+  },
+  {
+    "case": "nobody-named",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "27aaf82035befe89",
+    "answer": "**Who does what by when**\n\n| Who | What | By when |\n|---|---|---|\n| no name given | Clean the fridge (Kitchen) before the inspection | no date given |\n| Anna | Call the landlord about the lock | Wednesday |\n\n**Open questions**\n\n1. Who will clean the fridge?\n2. When is the inspection? The fridge has to be cleaned before it, but the notes give no day or date."
+  },
+  {
+    "case": "nobody-named",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "27aaf82035befe89",
+    "answer": "## Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| no name given | Clean the kitchen fridge before the inspection. | no date given |\n| Anna | Call the landlord about the lock. | Wednesday |\n\n## Open questions\n\n1. Who will clean the kitchen fridge, and what day or date is it due?"
+  },
+  {
+    "case": "not-decided",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "a616f85399986e48",
+    "answer": "## Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Sofia | Make the flyer | no date given |\n| Omar | Bring the old flyer to the office | tomorrow |\n\n## Open questions\n\n1. Sofia's flyer has no date given. The fair is on June 20, but the notes don't say the flyer is due then.\n2. New phone company (40 a month): not decided. Omar likes it a lot and everyone nodded, but the notes only say \"We'll look at it again some time.\" No one is named to do this and no date is given."
+  },
+  {
+    "case": "not-decided",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "a616f85399986e48",
+    "answer": "## Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| no name given | Look at the new phone company again | no date given |\n| Sofia Lind | Make the flyer | no date given |\n| Omar Said | Bring the old flyer to the office | tomorrow |\n\n## Open questions\n\n1. Who will look at the new phone company again, and when?\n2. When does Sofia Lind need to make the flyer?\n3. Will the office switch to the new phone company at 40 a month?"
+  },
+  {
+    "case": "two-people-one-name",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "8b269b06a0cbef64",
+    "answer": "**Who does what by when**\n\n| Who | What | By when |\n|---|---|---|\n| Chris | Order printer paper | Monday |\n| Dee | Update the price list | no date given |\n| Chris | Call the bank | no date given |\n\n**Open questions**\n\n1. Which Chris orders the printer paper, Chris Young or Chris Palmer?\n2. Which Chris calls the bank, Chris Young or Chris Palmer?\n3. By when should Dee update the price list? No date given.\n4. By when should Chris call the bank? No date given."
+  },
+  {
+    "case": "two-people-one-name",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "8b269b06a0cbef64",
+    "answer": "Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Chris | Order printer paper | Monday |\n| Dee Walsh | Update the price list | no date given |\n| Chris | Call the bank | no date given |\n\nOpen questions\n\n1. Which Chris (Chris Young or Chris Palmer) will order printer paper?\n2. When will Dee Walsh update the price list?\n3. Which Chris will call the bank, and by when?"
+  },
+  {
+    "case": "spanish",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "0cd426ca8f3af4b7",
+    "answer": "**Who does what by when**\n\n| Who | What | By when |\n|---|---|---|\n| Marta | Llamar al proveedor | el jueves |\n| Iván | Preparar el inventario | no date given |\n| no name given | Cambiar la bombilla del pasillo | no date given |\n\n**Open questions**\n\n1. Preparar el inventario (Iván): no date given. ¿Para cuándo tiene que estar?\n2. Cambiar la bombilla del pasillo: no name given, no date given. ¿Quién la cambia y para cuándo?\n3. ¿Cerramos en agosto? No se decidió; las notas dicen que se hablará otro día."
+  },
+  {
+    "case": "spanish",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "0cd426ca8f3af4b7",
+    "answer": "Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Marta | Llamar al proveedor | el jueves |\n| Iván | Preparar el inventario | no date given |\n| no name given | Cambiar la bombilla del pasillo | no date given |\n\nOpen questions\n\n1. ¿Para cuándo debe preparar Iván el inventario?\n2. ¿Quién cambiará la bombilla del pasillo y para cuándo?\n3. ¿Cerramos en agosto?"
+  },
+  {
+    "case": "changed-their-mind",
+    "maker": "Anthropic",
+    "model": "claude-sonnet-5-6",
+    "prompt": "2c1984c39b34fbfa",
+    "answer": "**Who does what by when**\n\n| Who | What | By when |\n|---|---|---|\n| Paul | Do the newsletter | Thu |\n| Nina | Check the address list first | Tue |\n| Paul | Ask for 2 quotes for the coffee machine | no date given |\n\n**Open questions**\n\n1. By when should Paul ask for the 2 coffee machine quotes? (no date given)"
+  },
+  {
+    "case": "changed-their-mind",
+    "maker": "OpenAI",
+    "model": "gpt-6.2-sol",
+    "prompt": "2c1984c39b34fbfa",
+    "answer": "## Who does what by when\n\n| Who | What | By when |\n|---|---|---|\n| Paul | Do the newsletter | Thu |\n| Nina | Check the address list first | Tue |\n| Paul | Ask for 2 coffee machine quotes | no date given |\n\n## Open questions\n\n1. By when should Paul ask for the 2 coffee machine quotes?"
+  }
+]
